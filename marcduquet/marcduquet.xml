@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Fri, 27 Nov 2026 21:22:06 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Dec 2026 13:11:33 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,23 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Nouvelles ornithos : 16-30 novembre 2026</title>
+		<link>https://marcduquet.com/nouvelles-ornithos-16-30-novembre-2026/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 13:11:32 +0000</pubDate>
+				<category><![CDATA[Observations]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Paléarctique occidental]]></category>
+		<category><![CDATA[Raretés]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9771</guid>
+
+					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le Râle des prés, mais aussi une Macreuse à front blanc au cap Gris-Nez, un Canard à front blanc dans les Côtes-d’Armor, une Sarcelle à ailes vertes dans le Finistère, un Vautour de Rüppel dans l’Ariège, un Aigle impérial en Camargue, l’Aigle criard estonien Karel qui traverse une nouvelle fois la France, un Busard d’Amérique dans le Morbihan,...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Topographie de l’oiseau (IV) : les parties nues</title>
 		<link>https://marcduquet.com/topographie-de-loiseau-iv-les-parties-nues/</link>
 		
@@ -110,22 +127,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9415</guid>
 
 					<description><![CDATA[Article mis à jour le 17 novembre 2026 Par Olivier Iborra La Sterne caspienne&#160;Hydroprogne&#160;caspia est une espèce cosmopolite, nicheuse sur tous les continents excepté l’Amérique du Sud&#160;; elle est toutefois rarement abondante et son aire de répartition est très sporadique (fig.&#160;1). Sa population mondiale est estimée à 250,000-470,000 individus (Wetlands International 2026), les effectifs les...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Observer les oiseaux dans le delta du fleuve Sénégal</title>
-		<link>https://marcduquet.com/observer-les-oiseaux-dans-le-delta-du-fleuve-senegal/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Sat, 07 Nov 2026 13:00:31 +0000</pubDate>
-				<category><![CDATA[Voyages]]></category>
-		<category><![CDATA[Oiseaux]]></category>
-		<category><![CDATA[Sénégal]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9218</guid>
-
-					<description><![CDATA[Par Patrick Triplet, Mohamédine Seck &#38; Moussa Niang Le delta du fleuve Sénégal couvre environ 5000 km2, près de 4000 au Sénégal et le reste en Mauritanie. Côté Sénégal, le delta est riche de zones de protection (fig.&#8216;1) aux statuts très différents&#160;: une aire marine protégée, qui couvre pratiquement tout le littoral et sa haute...]]></description>
 		
 		
 		
