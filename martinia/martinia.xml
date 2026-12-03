@@ -12,13 +12,13 @@
 	<atom:link href="https://martinia.insectes.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://martinia.insectes.org</link>
 	<description>Revue scientifique de l&#039;odonatologie française</description>
-	<lastBuildDate>Wed, 11 Nov 2026 08:25:15 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 18:54:58 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=6.7.11</generator>
+	<generator>https://wordpress.org/?v=6.7.12</generator>
 
 <image>
 	<url>https://martinia.insectes.org/wp-content/uploads/2020/12/cropped-Rene_martin-32x32.png</url>
@@ -28,6 +28,20 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Émergence d’Aeshna affinis Vander Linden, 1820, dans une mare temporaire des Pyrénées-Orientales après trois années d’assec (Odonata : Aeshnidae)</title>
+		<link>https://martinia.insectes.org/emergence-demaeshna-affinis-em-vander-linden-1820-dans-une-mare-temporaire-des-pyrenees-orientales-apres-trois-annees-dassec-odonata-aeshnidae/</link>
+		
+		<dc:creator><![CDATA[Bertrand Piney]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 05:05:00 +0000</pubDate>
+				<category><![CDATA[Non classé]]></category>
+		<guid isPermaLink="false">https://martinia.insectes.org/?p=7447</guid>
+
+					<description><![CDATA[Le 4 juin 2026, l’observation d’un Aeschnidé d’aspect ténéral aux ailes encore brillantes s’envolant de la végétation d’une mare temporaire (Fig. 1) de la commune d’Opoul-Périllos (Pyrénées-Orientales, 42,86789°N ; 2,88038°E) me pousse à y chercher des exuvies. Je collecte une exuvie identifiée par la suite à la loupe binoculaire comme appartenant à un mâle d’A. [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Suivi d’une population de Sympetrum pedemontanum (O.F. Müller in Allioni, 1766) récemment découverte dans le Haut-Languedoc (Hérault) (Odonata : Libellulidae)</title>
 		<link>https://martinia.insectes.org/suivi-dune-population-de-emsympetrum-pedemontanum-em-o-f-muller-in-allioni-1766-recemment-decouverte-dans-le-haut-languedoc-herault-odonata-libellulidae/</link>
 		
@@ -149,8 +163,8 @@
 		<category><![CDATA[log scale]]></category>
 		<category><![CDATA[parcours de dénombrement]]></category>
 		<category><![CDATA[Pollard walk]]></category>
-		<category><![CDATA[teneral]]></category>
 		<category><![CDATA[ténéral]]></category>
+		<category><![CDATA[teneral]]></category>
 		<guid isPermaLink="false">https://martinia.insectes.org/?p=7155</guid>
 
 					<description><![CDATA[Auteur(s)&#160;:Lambret Philippe Numérotation&#160;: Type de publication&#160;: Article]]></description>
@@ -199,26 +213,6 @@
 		<guid isPermaLink="false">https://martinia.insectes.org/?p=7057</guid>
 
 					<description><![CDATA[Orthetrum ransonnetii (Brauer, 1865) est une espèce de libellule des zones désertiques. D&#8217;origine mésasiatique, son aire de répartition s&#8217;étend du sud-ouest de l&#8217;Asie, de la péninsule Arabique au Maghreb ainsi que dans l’archipel des Canaries (Boudot et al., 2020) ; principalement au sein de la zone climatique Bwh (hot arid desert climate) (Kottek et al., [&#8230;]]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Un cas de cleptoparasitisme : Pseudagrion torridum Selys, 1876 prélevant une proie sur une toile d’araignée (Odonata : Coenagrionidae)</title>
-		<link>https://martinia.insectes.org/un-cas-de-cleptoparasitisme-empseudagrion-torridum-em-selys-1876-prelevant-une-proie-sur-une-toile-daraignee-odonata-coenagrionidae/</link>
-		
-		<dc:creator><![CDATA[Bertrand Piney]]></dc:creator>
-		<pubDate>Thu, 08 Jan 2026 05:52:40 +0000</pubDate>
-				<category><![CDATA[Non classé]]></category>
-		<category><![CDATA[Ethiopia]]></category>
-		<category><![CDATA[Éthiopie]]></category>
-		<category><![CDATA[lac Langano]]></category>
-		<category><![CDATA[Langano lake]]></category>
-		<category><![CDATA[prédation]]></category>
-		<category><![CDATA[predation]]></category>
-		<guid isPermaLink="false">https://martinia.insectes.org/?p=7028</guid>
-
-					<description><![CDATA[Le 30 octobre 2018, une heure avant le coucher du soleil (17:01) dans l’atmosphère brumeuse d’une fin de journée très chaude, j’ai inventorié les odonates sur la rive ouest du lac Langano (Fig. 1a) en Éthiopie (7°35&#8217;29.856&#8243; N, 38°41&#8217;34.968&#8243; E, alt. 1585 m). Très peu d’espèces se sont avérées être présentes dans les herbes basses d’une [&#8230;]]]></description>
 		
 		
 		
