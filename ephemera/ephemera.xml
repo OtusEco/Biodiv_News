@@ -12,7 +12,7 @@
 	<atom:link href="https://ephemera.insectes.org/publication/feed/" rel="self" type="application/rss+xml" />
 	<link>https://ephemera.insectes.org</link>
 	<description>Une revue scientifique dédiée aux insectes aquatiques.</description>
-	<lastBuildDate>Thu, 19 Nov 2026 10:43:30 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 09:56:13 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Chaetocladius preapicalis sp. n., a new crenophilic species occurring in Puy-de-Sancy area, continental France (Diptera, Chironomidae, Orthocladiinae)</title>
+		<link>https://ephemera.insectes.org/publication/chaetocladius-preapicalis-sp-n-a-new-crenophilic-species-occurring-in-puy-de-sancy-area-continental-france-diptera-chironomidae-orthocladiinae/</link>
+		
+		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 09:56:12 +0000</pubDate>
+				<category><![CDATA[conservation]]></category>
+		<category><![CDATA[Massif central]]></category>
+		<category><![CDATA[Massif central mountain]]></category>
+		<category><![CDATA[new species]]></category>
+		<category><![CDATA[nouvelle espèce]]></category>
+		<category><![CDATA[taxonomie]]></category>
+		<category><![CDATA[taxonomy]]></category>
+		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2490</guid>
+
+					<description><![CDATA[Male adult of Chaetocladius preapicalis sp. n. is described based on material recently collected in mountainous springs located at the River Gagne (National Nature Reserve of Chastreix-Sancy, Massif central mountain). Based on resemblance of some morphological characters (shape of: clypeus, anal point, virga and inferior volsella) C. preapicalis sp. n. keys directly close to C. [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Male adult of <em>Chaetocladius preapicalis</em> sp. n. is described based on material recently collected in mountainous springs located at the River Gagne (National Nature Reserve of Chastreix-Sancy, Massif central mountain). Based on resemblance of some morphological characters (shape of: clypeus, anal point, virga and inferior volsella) <em>C</em>. <em>preapicalis</em> sp. n. keys directly close to <em>C</em>. <em>montlibanus</em> Moubayed, 2026. Accordingly, both of the two species appear to belong to a same separate group of <em>Chaetocladius</em> species: the <em>montlibanus</em> group. Nevertheless, the new species is separated from the other congeners by a combination of the following distinctive unusual characters: clypeus trapezoidal, bearing 44 setae in 5 rows; palpomere 3 lacking sensilla coeloconica; anal point hyaline and triangular; virga small, bell-like; inferior volsella bilobed, apex short thumb-like; gonostylus arched, bearing a pre-apical pointed tooth; crista dorsalis linearly elongate, composed of distinct low striations.  Remarks on the taxonomic and ecology of the new species are highlighted.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Les Éphémères, Plécoptères et Trichoptères de la haute Romanche et du Torrent de l’Homme (Hautes-Alpes, France) : diversité et enjeux de conservation</title>
 		<link>https://ephemera.insectes.org/publication/les-ephemeres-plecopteres-et-trichopteres-de-la-haute-romanche-et-du-torrent-de-lhomme-hautes-alpes-france-diversite-et-enjeux-de-conservation/</link>
 		
@@ -260,35 +283,6 @@
 					<description><![CDATA[Les paramètres physico-chimiques de l’eau et la faune benthique de deux bassins fermés (zones de sources et marais) du haut piémont Est du Mont Liban septentrional (B.V. Orontes, alt. 1 720 &#8211; 2 150m), ont été étudiés. Ces milieux sont oligotrophes avec des eaux naturellement alcalines (pH = 8 à 8,2). Les espèces de Chironomides [&#8230;]]]></description>
 										<content:encoded><![CDATA[
 <p class="wp-block-paragraph">Les paramètres physico-chimiques de l’eau et la faune benthique de deux bassins fermés (zones de sources et marais) du haut piémont Est du Mont Liban septentrional (B.V. Orontes, alt. 1 720 &#8211; 2 150m), ont été étudiés. Ces milieux sont oligotrophes avec des eaux naturellement alcalines (pH = 8 à 8,2). Les espèces de Chironomides et de Coléoptères Hydrocanthares et Hydrophilides sont les plus nombreuses parmi les invertébrés recensés dans les milieux étudiés. La composition de la faune benthique dépend principalement du type de sources, de la nature de substrat, de la trophie de l’eau et de la durée des périodes d’assèchement. Il apparait que l’activité humaine n’affecte que légèrement le peuplement benthique jusqu’à présent.</p>
-
-
-
-<p class="wp-block-paragraph"></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Heleniella crenophila and H. helenae spp. n., two new species occurring in France (Diptera, Chironomidae)</title>
-		<link>https://ephemera.insectes.org/publication/heleniella-crenophila-and-h-helenae-spp-n-two-new-species-occurring-in-france-diptera-chironomidae/</link>
-		
-		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
-		<pubDate>Mon, 27 Jul 2026 09:08:35 +0000</pubDate>
-				<category><![CDATA[Alpes maritimes]]></category>
-		<category><![CDATA[conservation]]></category>
-		<category><![CDATA[Eastern Pyrenees]]></category>
-		<category><![CDATA[Maritime Alps]]></category>
-		<category><![CDATA[new species]]></category>
-		<category><![CDATA[nouvelle espèce]]></category>
-		<category><![CDATA[Pyrénées orientales]]></category>
-		<category><![CDATA[taxonomie]]></category>
-		<category><![CDATA[taxonomy]]></category>
-		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2414</guid>
-
-					<description><![CDATA[Heleniella crenophila sp. n. and H. helenae sp. n. are described and diagnosed based on material collected in two high mountainous sites: the first one in the maritime Alps (spring of Fontanalba, SE-France, alt. 1700-1500 m), the second in eastern Pyrenees (glacial upper stream of the River Têt, Massif of Carlit, S-France, alt. 2300-2100 m). [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><em>Heleniella crenophila </em>sp. n. and <em>H</em>. <em>helenae</em> sp. n. are described and diagnosed based on material collected in two high mountainous sites: the first one in the maritime Alps (spring of Fontanalba, SE-France, alt. 1700-1500 m), the second in eastern Pyrenees (glacial upper stream of the River Têt, Massif of Carlit, S-France, alt. 2300-2100 m). <em>H</em>. <em>crenophila</em> sp. n. is described as male adult and pupal exuviae, <em>H</em>. <em>helenae</em> sp. n. is described only as male adult. <em>H. crenophila</em> sp. n. keys near <em>H. ornaticollis</em> (Edwards, 1929) and <em>H. assiana</em> Moubayed, 2026, while <em>H. helenae</em> sp. n. resembles to <em>H. gaultieri</em> Moubayed, 2018. Main distinguishing characters found in the male adult are: distribution pattern and number of setae on postnotum, unusual shape of virga, sternapodeme, phallapodeme, anal point, inferior volsella and gonostylus. The pupal exuviae of <em>H</em>. <em>crenophila </em>sp. n. is briefly described and illustrated on the basis of the chaetotaxy and distribution pattern of armament on sternites I-III. To date, the two discovered species increase the total number of known <em>Heleniella</em> species to six from France, with <em>H</em>.<em> dorieri </em>Serra-Tosio, 1966,<em> H. gaultieri</em>,<em> H</em>.<em> ornaticollis </em>and <em>H</em>.<em> serratosioi</em> Ringe, 1976. Taxonomic notes and comments on the ecology and geographical distribution of the two new species are given. </p>
 
 
 
