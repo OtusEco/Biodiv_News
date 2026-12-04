@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Tue, 01 Dec 2026 13:11:33 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 09:13:38 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>L’Accenteur mouchet, un nouveau nicheur pour la Corse</title>
+		<link>https://marcduquet.com/laccenteur-mouchet-un-nouveau-nicheur-pour-la-corse/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 09:13:37 +0000</pubDate>
+				<category><![CDATA[Ornithologie]]></category>
+		<category><![CDATA[Corse]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Nidification]]></category>
+		<category><![CDATA[Prunella modularis]]></category>
+		<category><![CDATA[Statut]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9755</guid>
+
+					<description><![CDATA[Par Bernard Recorbet, Pierre Zimberlin, Lisa Brenot, Philippe Ansel, Yves Lecureux et Julien Baudat-Franceschi Depuis mai 2018, date à laquelle les premiers chants ont été notés au dessus de la station de Capanelle à Ghisoni (Corse), une quinzaine de données d’Accenteur mouchet&#160;Prunella&#160;modularis, essentiellement des oiseaux chanteurs, ont été obtenues en période de reproduction sur l’île...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Nouvelles ornithos : 16-30 novembre 2026</title>
 		<link>https://marcduquet.com/nouvelles-ornithos-16-30-novembre-2026/</link>
 		
@@ -39,7 +58,7 @@
 		<category><![CDATA[Raretés]]></category>
 		<guid isPermaLink="false">https://marcduquet.com/?p=9771</guid>
 
-					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le Râle des prés, mais aussi une Macreuse à front blanc au cap Gris-Nez, un Canard à front blanc dans les Côtes-d’Armor, une Sarcelle à ailes vertes dans le Finistère, un Vautour de Rüppel dans l’Ariège, un Aigle impérial en Camargue, l’Aigle criard estonien Karel qui traverse une nouvelle fois la France, un Busard d’Amérique dans le Morbihan,...]]></description>
+					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le&#160;Râle des prés, mais aussi une&#160;Macreuse à front blanc&#160;au cap Gris-Nez, un&#160;Canard à front blanc&#160;dans les Côtes-d’Armor, une&#160;Sarcelle à ailes vertes&#160;dans le Finistère, un&#160;Vautour de Rüppel&#160;dans l’Ariège, un&#160;Aigle impérial&#160;en Camargue, l’Aigle criard&#160;estonien&#160;Karel&#160;qui traverse une nouvelle fois la France, un&#160;Busard d’Amérique&#160;dans le Morbihan,...]]></description>
 		
 		
 		
@@ -109,24 +128,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9658</guid>
 
 					<description><![CDATA[Le mois de novembre commence en fanfare avec de nouveau une première française&#160;: après le Merle d’Amérique observé sur l’île de Sein en octobre, c’est un&#160;Butor d’Amérique&#160;qui a été trouvé en Bretagne (voir l’encadré). À signaler également un afflux (modéré à ce jour) de&#160;Cassenoix mouchetés&#160;sibériens et de nouveau une belle moisson de passereaux occasionnels&#160;: le...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>La Sterne caspienne est-elle en augmentation en France ?</title>
-		<link>https://marcduquet.com/la-sterne-caspienne-est-elle-en-augmentation-en-france/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Thu, 12 Nov 2026 07:04:57 +0000</pubDate>
-				<category><![CDATA[Ornithologie]]></category>
-		<category><![CDATA[France]]></category>
-		<category><![CDATA[Hydroprogne caspia]]></category>
-		<category><![CDATA[Migration]]></category>
-		<category><![CDATA[Statut]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9415</guid>
-
-					<description><![CDATA[Article mis à jour le 17 novembre 2026 Par Olivier Iborra La Sterne caspienne&#160;Hydroprogne&#160;caspia est une espèce cosmopolite, nicheuse sur tous les continents excepté l’Amérique du Sud&#160;; elle est toutefois rarement abondante et son aire de répartition est très sporadique (fig.&#160;1). Sa population mondiale est estimée à 250,000-470,000 individus (Wetlands International 2026), les effectifs les...]]></description>
 		
 		
 		
