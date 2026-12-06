@@ -12,7 +12,7 @@
 	<atom:link href="https://www.ornithomedia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.ornithomedia.com/</link>
 	<description>Le web de l&#039;ornithologie</description>
-	<lastBuildDate>Fri, 04 Dec 2026 12:23:30 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 10:56:31 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -27,6 +27,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Sortie ornithologique dans la réserve naturelle du domaine de Beauguillot (Manche) le 11 décembre 2026</title>
+		<link>https://www.ornithomedia.com/breves/sortie-ornithologique-dans-la-reserve-naturelle-du-domaine-de-beauguillot-manche-le-11-decembre-2026/</link>
+					<comments>https://www.ornithomedia.com/breves/sortie-ornithologique-dans-la-reserve-naturelle-du-domaine-de-beauguillot-manche-le-11-decembre-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[David]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 07:30:00 +0000</pubDate>
+				<category><![CDATA[Brèves]]></category>
+		<guid isPermaLink="false">https://www.ornithomedia.com/?p=284706</guid>
+
+					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/sortie-ornithologique-dans-la-reserve-naturelle-du-domaine-de-beauguillot-manche-le-11-decembre-2026/">Sortie ornithologique dans la réserve naturelle du domaine de Beauguillot (Manche) le 11 décembre 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/sortie-ornithologique-dans-la-reserve-naturelle-du-domaine-de-beauguillot-manche-le-11-decembre-2026/">Sortie ornithologique dans la réserve naturelle du domaine de Beauguillot (Manche) le 11 décembre 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.ornithomedia.com/breves/sortie-ornithologique-dans-la-reserve-naturelle-du-domaine-de-beauguillot-manche-le-11-decembre-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Les irruptions automnales de Cassenoix mouchetés sibériens ne seraient pas liées à l&#8217;abondance de noisettes</title>
 		<link>https://www.ornithomedia.com/breves/les-irruptions-automnales-de-cassenoix-mouchetes-siberiens-ne-seraient-pas-liees-a-labondance-de-noisettes/</link>
 					<comments>https://www.ornithomedia.com/breves/les-irruptions-automnales-de-cassenoix-mouchetes-siberiens-ne-seraient-pas-liees-a-labondance-de-noisettes/#respond</comments>
@@ -210,27 +230,6 @@
 					
 					<wfw:commentRss>https://www.ornithomedia.com/magazine/analyses/comment-expliquer-lafflux-dhirondelles-de-rochers-dans-le-nord-ouest-de-leurope-en-novembre-2026/feed/</wfw:commentRss>
 			<slash:comments>2</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Description d&#8217;une nouvelle espèce de passereau du genre Chamaeza dans le massif montagneux de Baturité (Brésil)</title>
-		<link>https://www.ornithomedia.com/magazine/etudes/description-dune-nouvelle-espece-de-passereau-du-genre-chamaeza-dans-le-massif-montagneux-de-baturite-bresil/</link>
-					<comments>https://www.ornithomedia.com/magazine/etudes/description-dune-nouvelle-espece-de-passereau-du-genre-chamaeza-dans-le-massif-montagneux-de-baturite-bresil/#respond</comments>
-		
-		<dc:creator><![CDATA[David]]></dc:creator>
-		<pubDate>Wed, 18 Nov 2026 16:03:53 +0000</pubDate>
-				<category><![CDATA[Études]]></category>
-		<category><![CDATA[Magazine]]></category>
-		<guid isPermaLink="false">https://www.ornithomedia.com/?p=284047</guid>
-
-					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/etudes/description-dune-nouvelle-espece-de-passereau-du-genre-chamaeza-dans-le-massif-montagneux-de-baturite-bresil/">Description d&rsquo;une nouvelle espèce de passereau du genre Chamaeza dans le massif montagneux de Baturité (Brésil)</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/etudes/description-dune-nouvelle-espece-de-passereau-du-genre-chamaeza-dans-le-massif-montagneux-de-baturite-bresil/">Description d&rsquo;une nouvelle espèce de passereau du genre Chamaeza dans le massif montagneux de Baturité (Brésil)</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.ornithomedia.com/magazine/etudes/description-dune-nouvelle-espece-de-passereau-du-genre-chamaeza-dans-le-massif-montagneux-de-baturite-bresil/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
 		
 		
 			</item>
