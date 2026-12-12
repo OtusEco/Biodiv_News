@@ -12,13 +12,13 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Fri, 04 Dec 2026 09:13:38 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 19:21:22 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
 	<url>https://marcduquet.com/wp-content/uploads/2024/12/cropped-cropped-logo_seul_site-32x32.png</url>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Une année 2026 sous le signe de l’Élanion blanc, en Franche-Comté et ailleurs</title>
+		<link>https://marcduquet.com/une-annee-2026-sous-le-signe-de-lelanion-blanc-en-franche-comte-et-ailleurs/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 18:01:56 +0000</pubDate>
+				<category><![CDATA[Ornithologie]]></category>
+		<category><![CDATA[Elanus caeruleus]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Franche-Comté]]></category>
+		<category><![CDATA[Nidification]]></category>
+		<category><![CDATA[Statut]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9837</guid>
+
+					<description><![CDATA[Par Jean-Philippe Paul L’année 2026 est entrée dans l’histoire météorologique avec ses canicules, son interminable sécheresse et ses incendies spectaculaires. Aux Pays-Bas, en Belgique, dans le nord de la France ou dans le massif jurassien, ce sentiment de monde qui bascule s’est également traduit dans le domaine ornithologique, avec l’installation remarquable de l’Élanion blanc, originaire...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>L’Accenteur mouchet, un nouveau nicheur pour la Corse</title>
 		<link>https://marcduquet.com/laccenteur-mouchet-un-nouveau-nicheur-pour-la-corse/</link>
 		
@@ -111,23 +130,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9741</guid>
 
 					<description><![CDATA[Depuis quelques années Grégoire Duffez compile les données de l’île de Sein (Finistère) afin de publier une synthèse ornithologique annuelle. Ses objectifs sont mulptiples : 1) dresser un bilan exhaustif et le plus précis possible des observations ornithologiques effectuées dans l’année, 2) apporter des éléments d’information pour compléter les connaissances (identification, migration, sous-espèces, rareté etc…),...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Nouvelles ornithos : 1-15 novembre 2026</title>
-		<link>https://marcduquet.com/nouvelles-ornithos-1-15-novembre-2026/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Mon, 16 Nov 2026 10:02:12 +0000</pubDate>
-				<category><![CDATA[Observations]]></category>
-		<category><![CDATA[France]]></category>
-		<category><![CDATA[Paléarctique occidental]]></category>
-		<category><![CDATA[Raretés]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9658</guid>
-
-					<description><![CDATA[Le mois de novembre commence en fanfare avec de nouveau une première française&#160;: après le Merle d’Amérique observé sur l’île de Sein en octobre, c’est un&#160;Butor d’Amérique&#160;qui a été trouvé en Bretagne (voir l’encadré). À signaler également un afflux (modéré à ce jour) de&#160;Cassenoix mouchetés&#160;sibériens et de nouveau une belle moisson de passereaux occasionnels&#160;: le...]]></description>
 		
 		
 		
