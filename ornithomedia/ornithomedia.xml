@@ -12,7 +12,7 @@
 	<atom:link href="https://www.ornithomedia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.ornithomedia.com/</link>
 	<description>Le web de l&#039;ornithologie</description>
-	<lastBuildDate>Mon, 14 Dec 2026 18:13:39 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 18:44:40 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -27,6 +27,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Un séjour ornithologique hivernal aux Pays-Bas riche en raretés en février 2026</title>
+		<link>https://www.ornithomedia.com/magazine/voyages/un-sejour-ornithologique-hivernal-aux-pays-bas-riche-en-raretes-en-fevrier-2026/</link>
+					<comments>https://www.ornithomedia.com/magazine/voyages/un-sejour-ornithologique-hivernal-aux-pays-bas-riche-en-raretes-en-fevrier-2026/#respond</comments>
+		
+		<dc:creator><![CDATA[David]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
+				<category><![CDATA[Magazine]]></category>
+		<category><![CDATA[Voyages]]></category>
+		<guid isPermaLink="false">https://www.ornithomedia.com/?p=285078</guid>
+
+					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/voyages/un-sejour-ornithologique-hivernal-aux-pays-bas-riche-en-raretes-en-fevrier-2026/">Un séjour ornithologique hivernal aux Pays-Bas riche en raretés en février 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/voyages/un-sejour-ornithologique-hivernal-aux-pays-bas-riche-en-raretes-en-fevrier-2026/">Un séjour ornithologique hivernal aux Pays-Bas riche en raretés en février 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.ornithomedia.com/magazine/voyages/un-sejour-ornithologique-hivernal-aux-pays-bas-riche-en-raretes-en-fevrier-2026/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Un beau cadeau de fin d&#8217;année : la découverte d&#8217;un Tchitrec de paradis en Israël en décembre 2026 !</title>
 		<link>https://www.ornithomedia.com/breves/un-beau-cadeau-de-fin-dannee-decouverte-dun-tchitrec-de-paradis-en-israel-en-decembre-2026/</link>
 					<comments>https://www.ornithomedia.com/breves/un-beau-cadeau-de-fin-dannee-decouverte-dun-tchitrec-de-paradis-en-israel-en-decembre-2026/#respond</comments>
@@ -42,26 +63,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.ornithomedia.com/breves/un-beau-cadeau-de-fin-dannee-decouverte-dun-tchitrec-de-paradis-en-israel-en-decembre-2026/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>26ème concours International de Photo Nature de la réserve de Séné (Morbihan)</title>
-		<link>https://www.ornithomedia.com/breves/26eme-concours-international-de-photo-nature-de-la-reserve-de-sene-morbihan/</link>
-					<comments>https://www.ornithomedia.com/breves/26eme-concours-international-de-photo-nature-de-la-reserve-de-sene-morbihan/#respond</comments>
-		
-		<dc:creator><![CDATA[David]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 07:30:00 +0000</pubDate>
-				<category><![CDATA[Brèves]]></category>
-		<guid isPermaLink="false">https://www.ornithomedia.com/?p=284994</guid>
-
-					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/26eme-concours-international-de-photo-nature-de-la-reserve-de-sene-morbihan/">26ème concours International de Photo Nature de la réserve de Séné (Morbihan)</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/26eme-concours-international-de-photo-nature-de-la-reserve-de-sene-morbihan/">26ème concours International de Photo Nature de la réserve de Séné (Morbihan)</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.ornithomedia.com/breves/26eme-concours-international-de-photo-nature-de-la-reserve-de-sene-morbihan/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
