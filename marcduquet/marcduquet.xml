@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Fri, 11 Dec 2026 19:21:22 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 18:12:50 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,23 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Nouvelles ornithos : 1-15 décembre 2026</title>
+		<link>https://marcduquet.com/nouvelles-ornithos-1-15-decembre-2026/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 10:40:13 +0000</pubDate>
+				<category><![CDATA[Observations]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Paléarctique occidental]]></category>
+		<category><![CDATA[Raretés]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9918</guid>
+
+					<description><![CDATA[Un quinzaine un peu plus calme que les précédentes. À signaler toutefois l’observation d’une Sarcelle élégante en Bretagne, alors qu’une autre potentiellement sauvage a été vue en Angleterre et qu&#8217;une autre était aux Pays-Bas… Quelques anatidés nord-américains classiques (Sarcelle à ailes vertes, Macreuse à front blanc, Fuligule à tête noire, Canard à front blanc) sont...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Une année 2026 sous le signe de l’Élanion blanc, en Franche-Comté et ailleurs</title>
 		<link>https://marcduquet.com/une-annee-2026-sous-le-signe-de-lelanion-blanc-en-franche-comte-et-ailleurs/</link>
 		
@@ -77,7 +94,7 @@
 		<category><![CDATA[Raretés]]></category>
 		<guid isPermaLink="false">https://marcduquet.com/?p=9771</guid>
 
-					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le&#160;Râle des prés, mais aussi une&#160;Macreuse à front blanc&#160;au cap Gris-Nez, un&#160;Canard à front blanc&#160;dans les Côtes-d’Armor, une&#160;Sarcelle à ailes vertes&#160;dans le Finistère, un&#160;Vautour de Rüppel&#160;dans l’Ariège, un&#160;Aigle impérial&#160;en Camargue, l’Aigle criard&#160;estonien&#160;Karel&#160;qui traverse une nouvelle fois la France, un&#160;Busard d’Amérique&#160;dans le Morbihan,...]]></description>
+					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le Râle des prés, mais aussi une Macreuse à front blanc au cap Gris-Nez, un Canard à front blanc dans les Côtes-d’Armor, une Sarcelle à ailes vertes dans le Finistère, un Vautour de Rüppel dans l’Ariège, un Aigle impérial en Camargue, l’Aigle criard estonien Karel qui traverse une nouvelle fois la France, un Busard d’Amérique dans le Morbihan,...]]></description>
 		
 		
 		
@@ -116,20 +133,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9613</guid>
 
 					<description><![CDATA[L&#8217;observation de trois Robins à flancs roux&#160;Tarsiger cyanurus en France cet automne m’a incité à faire le point sur le statut de cette espèce sibérienne dans notre pays, où son apparition semble de plus en plus régulière, sans doute en lien avec l’explosion de la population finlandaise, qui atteindrait 22000&#160;couples (Rajasärkkä&#160;2025, Duquet 2025). I –&#160;Le...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Île de Sein : des synthèses ornithologiques de grande qualité !</title>
-		<link>https://marcduquet.com/ile-de-sein-des-syntheses-ornithologiques-de-grande-qualite/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Wed, 18 Nov 2026 11:59:12 +0000</pubDate>
-				<category><![CDATA[Mon avis sur…]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9741</guid>
-
-					<description><![CDATA[Depuis quelques années Grégoire Duffez compile les données de l’île de Sein (Finistère) afin de publier une synthèse ornithologique annuelle. Ses objectifs sont mulptiples : 1) dresser un bilan exhaustif et le plus précis possible des observations ornithologiques effectuées dans l’année, 2) apporter des éléments d’information pour compléter les connaissances (identification, migration, sous-espèces, rareté etc…),...]]></description>
 		
 		
 		
