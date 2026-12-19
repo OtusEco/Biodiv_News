@@ -12,7 +12,7 @@
 	<atom:link href="https://www.zoom-nature.fr/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.zoom-nature.fr</link>
 	<description>Chroniques Nature &#38; Sciences</description>
-	<lastBuildDate>Sun, 06 Dec 2026 15:44:40 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 09:48:50 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,378 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=6.5.5</generator>
 	<item>
+		<title>Le fonctionnement d’un bassin versant forestier</title>
+		<link>https://www.zoom-nature.fr/le-fonctionnement-dun-bassin-versant-forestier/</link>
+		
+		<dc:creator><![CDATA[Gérard GUILLOT]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 09:48:49 +0000</pubDate>
+				<category><![CDATA[Bassin versant]]></category>
+		<category><![CDATA[Cycle de l&#039;eau]]></category>
+		<guid isPermaLink="false">https://www.zoom-nature.fr/?p=39003</guid>
+
+					<description><![CDATA[<p>18/12/2026 Cette chronique propose une introduction au cycle de l’eau&#160;à l’échelle du bassin versant ; [&#8230;]</p>
+<p>The post <a href="https://www.zoom-nature.fr/le-fonctionnement-dun-bassin-versant-forestier/">Le fonctionnement d’un bassin versant forestier</a> first appeared on <a href="https://www.zoom-nature.fr">Zoom Nature</a>.</p>]]></description>
+										<content:encoded><![CDATA[<p>18/12/2026 Cette chronique propose une introduction au cycle de l’eau&nbsp;à l’échelle du bassin versant ; elle s’appuie sur une publication (Biblio) axée sur les cours d’eau forestiers. Bon nombre des processus et principes de gestion abordés dans ce contexte forestier s’appliquent également à d’autres types de cours d’eau. Cette présentation très générale du cycle de l’eau est l’occasion d’introduire le riche vocabulaire «&nbsp;technique&nbsp;» associé&nbsp;: les mots du bassin versant en quelque sorte&nbsp;!</p>
+
+
+
+<h2 class="wp-block-heading">Hydrologie et bassins versants</h2>
+
+
+
+<p>En hydrologie (la science de «&nbsp;l’eau sur Terre&nbsp;»), l’unité de référence est le <strong>bassin versant</strong>&nbsp;: &nbsp;l’étendue de terre sur laquelle toutes les précipitations qui tombent s’écoulent vers un même point, (plan d’eau, cours d’eau ou creux dans le paysage), selon la topographie.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2.jpg"><img fetchpriority="high" decoding="async" width="1024" height="665" data-id="39006" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2.jpg" alt="" class="wp-image-39006" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2-300x195.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2-768x499.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-2-600x390.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Bassin versant de l&rsquo;Ouysse (Causse calcaire) (Thierry46 ; C.C. 3.0)</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1.png"><img decoding="async" width="1024" height="877" data-id="39005" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1.png" alt="" class="wp-image-39005" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1.png 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1-300x257.png 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1-768x658.png 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf0-1-600x514.png 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Bassin versant de l&rsquo;étang de Rouvres (Lorraine) (Le ghola ; C.C. 4.0)</figcaption></figure>
+</figure>
+
+
+
+<p>Ses limites sont déterminées par ses points hauts topographiques. Dans les régions montagneuses ou vallonnées, il est relativement aisé de délimiter les bassins versants&nbsp;: leurs limites correspondent alors aux lignes de crête. En revanche, en plaine, cela peut devenir complexe&nbsp;: la différence d’altitude entre les points les plus hauts et les plus bas peut être très réduite (de l’ordre de quelques cm parfois&nbsp;!).</p>
+
+
+
+<p>Quel que soit l’endroit où l’on se trouve sur Terre, on est au sein d’un bassin versant&nbsp;: en effet, il existe toujours des différences d’altitude ; ainsi, lorsque des précipitations surviennent, même si elles sont rares, la topographie du bassin versant détermine les zones où l’eau s’écoulera et s’accumulera. Ruisseaux et rivières ne sont, par définition, que des points bas où se concentrent les écoulements de surface.</p>
+
+
+
+<p>Les bassins versants de petite taille sont imbriqués dans des bassins plus vastes ; le plus souvent, on se trouve donc simultanément dans plusieurs bassins versants emboités. Un bassin versant atteint sa taille maximale lorsque le cours d’eau concerné se jette directement dans un océan ou une mer.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2.jpg"><img decoding="async" width="1024" height="712" data-id="39008" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2.jpg" alt="" class="wp-image-39008" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2-300x209.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2-768x534.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-2-600x417.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Deux exemples de Ruisseaux en tête de bassin (Auvergne) </figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1.jpg"><img loading="lazy" decoding="async" width="1024" height="642" data-id="39007" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1.jpg" alt="" class="wp-image-39007" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1-300x188.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1-768x482.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf1-1-600x376.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</figure>
+
+
+
+<p>&nbsp;Les zones amont ou <strong>têtes de bassin</strong> désignent les parties hautes du bassin versant (les segments supérieurs du réseau hydrographique), où l&rsquo;humidité du sol et le ruissellement de surface commencent à se concentrer. Dans les petits bassins versants, cette zone amont peut être restreinte ; dans les grands bassins versants, elle englobe généralement plusieurs bassins versants de petite taille, emboîtés au sein de l&rsquo;ensemble.</p>
+
+
+
+<p><em>Ex. Le bassin versant de la Loire&nbsp;: un tiers de la France&nbsp;; celui de la Veyre (affluent de l’Allier, lui-même affluent de la Loire&nbsp;; 63)&nbsp;: 168km².</em></p>
+
+
+
+<p><strong>L’exutoire </strong>d’un bassin versant correspond à la zone par laquelle les eaux s’écoulent, au point où un cours d’eau ou une rivière rejoint ou alimente une autre étendue d’eau. Ce point de rencontre entre deux ou plusieurs cours d’eau ou étendues d’eau est appelé <strong>confluence</strong>.</p>
+
+
+
+<h2 class="wp-block-heading">Le cycle hydrologique</h2>
+
+
+
+<p>Le <strong>cycle hydrologique</strong> décrit la manière dont l’eau est stockée et se déplace au sein et entre les bassins versants. Voyons-en les composantes principales (approche simplifiée).</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1.jpg"><img loading="lazy" decoding="async" width="1024" height="667" data-id="39009" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1.jpg" alt="" class="wp-image-39009" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1-300x195.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1-768x500.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-1-600x391.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2.jpg"><img loading="lazy" decoding="async" width="1024" height="701" data-id="39010" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2.jpg" alt="" class="wp-image-39010" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2-300x205.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2-768x526.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-2-600x411.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</figure>
+
+
+
+<p>Les <strong>précipitations</strong> constituent l’apport en eau des bassins versants, principalement sous forme de pluie, de neige, de grésil ou de grêle. Dans certains milieux de haute altitude, le brouillard, y compris givrant, peut représenter une part importante des précipitations annuelles. Les régions où les précipitations se manifestent essentiellement sous forme de pluie sont dites <strong>à prédominance pluviale</strong>, versus à <strong>prédominance nivale </strong>quand la neige domine. Dans le second cas, le <strong>débit des cours d’eau</strong> dépend, durant la majeure partie de l’année, de la fonte des manteaux neigeux accumulés en altitude.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig.jpg"><img loading="lazy" decoding="async" width="1024" height="677" data-id="39021" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig.jpg" alt="" class="wp-image-39021" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig-300x198.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig-768x508.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-neig-600x397.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv.jpg"><img loading="lazy" decoding="async" width="1024" height="685" data-id="39015" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv.jpg" alt="" class="wp-image-39015" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv-300x201.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv-768x514.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-giv-600x401.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</figure>
+
+
+
+<p>Même dans les régions où les chutes de neige contribuent significativement au total annuel des précipitations et où le manteau neigeux persiste une grande partie de l’hiver, la pluie demeure la composante prépondérante ; en effet, le manteau neigeux a entièrement fondu à la fin du printemps, et l’humidité disponible durant la saison de croissance dépend alors des pluies.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-medium"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro.jpg"><img loading="lazy" decoding="async" width="300" height="278" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro-300x278.jpg" alt="" class="wp-image-39011" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro-300x278.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro-768x712.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro-600x557.jpg 600w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf2-oro.jpg 828w" sizes="(max-width: 300px) 100vw, 300px" /></a><figcaption class="wp-element-caption">Extrait de l&rsquo;article Biblio</figcaption></figure></div>
+
+
+<p>Les précipitations sont influencées par l&rsquo;altitude. Les zones montagneuses reçoivent généralement davantage de précipitations que les basses terres proches (<strong>effet orographique</strong>) : les courants d&rsquo;air ascendants se refroidissent et libèrent leur humidité sous forme de précipitations. Cet effet explique également pourquoi les <strong>versants sous le vent</strong> (à l’opposé de la direction du vent) des montagnes ou des chaînes de montagnes reçoivent moins de précipitations que les <strong>versants au vent</strong>&nbsp;: la majeure partie de l&rsquo;humidité disponible est perdue sous forme de précipitations avant que la masse d&rsquo;air n&rsquo;atteigne le versant sous le vent.</p>
+
+
+
+<p>Les écarts de précipitations entre les versants au vent et sous le vent peuvent être importants, entraînant la formation d&rsquo;écosystèmes très différents. Ainsi, les forêts situées sur le versant Est sont dominées par une végétation adaptée à des conditions plus sèches.</p>
+
+
+
+<h2 class="wp-block-heading">Interception forestière</h2>
+
+
+
+<p>Dans les forêts, la majeure partie des précipitations doit «&nbsp;traverser&nbsp;» la végétation pour atteindre le sol. En présence de feuillage, seule une faible proportion de l’eau atteint directement le sol sans entrer en contact auparavant avec la canopée.</p>
+
+
+
+<p>Les précipitations retenues par la canopée représentent <strong>l&rsquo;interception</strong>. Une partie n&rsquo;atteint jamais le sol, car elle s&rsquo;évapore vers l&rsquo;atmosphère.&nbsp; Des pertes par interception peuvent également survenir lorsque les précipitations sont captées par d’autres types de végétation ou des surfaces artificialisées. La végétation forestière entraîne généralement des pertes par interception plus importantes que la plupart des autres types de surfaces, car elle est formée de multiples strates de feuillage, soit autant d’occasions d’interception et de rétention des précipitations.</p>
+
+
+
+<p>Dans les forêts, une part des précipitations interceptées finit par atteindre le sol soit&nbsp;:</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout.jpg"><img loading="lazy" decoding="async" width="1024" height="837" data-id="39016" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout.jpg" alt="" class="wp-image-39016" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout-300x245.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout-768x628.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout-600x490.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2.jpg"><img loading="lazy" decoding="async" width="1024" height="774" data-id="39017" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2.jpg" alt="" class="wp-image-39017" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2-300x227.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2-768x581.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-gout2-600x454.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">SAINT MYON 63</figcaption></figure>
+</figure>
+
+
+
+<p>&#8211; par le biais de <strong>l’égouttement</strong>&nbsp;: les précipitations qui s’égouttent ou tombent au sol depuis le couvert végétal qui les a interceptées</p>
+
+
+
+<p>&#8211; par le <strong>ruissellement le long des troncs</strong>&nbsp;: ce qui s’écoule le long des branches et du tronc des arbres pour atteindre le sol.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg1.jpg"><img loading="lazy" decoding="async" width="392" height="768" data-id="39012" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg1.jpg" alt="" class="wp-image-39012" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg1.jpg 392w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg1-153x300.jpg 153w" sizes="(max-width: 392px) 100vw, 392px" /></a><figcaption class="wp-element-caption">Peuplier (écorce rugueuse)</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg2.jpg"><img loading="lazy" decoding="async" width="379" height="768" data-id="39013" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg2.jpg" alt="" class="wp-image-39013" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg2.jpg 379w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg2-148x300.jpg 148w" sizes="(max-width: 379px) 100vw, 379px" /></a><figcaption class="wp-element-caption">Sapin (Conifère, écorce assez lisse)</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg3.jpg"><img loading="lazy" decoding="async" width="390" height="768" data-id="39014" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg3.jpg" alt="" class="wp-image-39014" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg3.jpg 390w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-eg3-152x300.jpg 152w" sizes="(max-width: 390px) 100vw, 390px" /></a><figcaption class="wp-element-caption">Hêtre (feuillu, écorce très lisse)</figcaption></figure>
+</figure>
+
+
+
+<p>Dans le cas de précipitations liquides, les gouttes qui s’écoulent confluent souvent sur les feuilles, rameaux ou branches et forment des gouttes plus grosses ; ceci facilite alors leur passage à travers les différentes strates du feuillage. De même, les gouttes qui ruissellent le long de l’arbre fusionnent et grossissent à mesure qu’elles descendent, ce qui augmente leurs chances d’atteindre le sol sans s’évaporer.</p>
+
+
+
+<p>En règle générale, les épisodes de fortes précipitations se traduisent par une proportion plus faible d’eau interceptée et évaporée&nbsp;: les gouttes plus grosses et denses traversent plus aisément le couvert forestier. Par ailleurs, ces épisodes s’accompagnent fréquemment de vents violents qui favorisent le transfert des gouttes d’eau vers le sol.</p>
+
+
+
+<p>Le vent peut accélérer l’évaporation, surtout après l’arrêt précipitations alors que l’atmosphère n’est plus saturée en humidité. Il joue également un rôle majeur dans les pertes par interception et dans le transfert de la neige vers le sol. Il peut faire tomber la neige accumulée sur les feuillages au sol&nbsp;; il peut aussi provoquer la transformation en vapeur d’eau (sublimation) d’une quantité importante de neige stockée dans la couronne des arbres&nbsp;: ce sont autant de précipitations qui n’atteignent pas le sol.</p>
+
+
+
+<p>Les essences d’arbres d’un bassin versant forestier interfèrent fortement avec l’interception des précipitations et leur transfert vers le sol. Les arbres aux branches orientées vers le haut interceptent plus d’eau que ceux aux branches dirigées vers le bas ; ces dernières favorisent au contraire l’évacuation des précipitations, en particulier de la neige. Des branches souples, facilement déplacées par le vent, peuvent laisser passer davantage d’eau vers le sol que des branches rigides qui résistent à la force du vent. Ainsi, la quantité d’eau atteignant le sol peut être plus importante sous des arbres jeunes que sous des arbres adultes de la même essence, les premiers possédant des branches et des troncs plus flexibles.</p>
+
+
+
+<p>L’écoulement le long des troncs, qui ne représente généralement qu’environ 2 à 5 % des précipitations atteignant le sol, est plus efficace sur les arbres à écorce lisse (érables, hêtre, …) que sur ceux à écorce rugueuse (chênes, conifères).</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1.jpg"><img loading="lazy" decoding="async" width="1024" height="695" data-id="39018" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1.jpg" alt="" class="wp-image-39018" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1-300x204.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1-768x521.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou1-600x407.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2.jpg"><img loading="lazy" decoding="async" width="1024" height="696" data-id="39019" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2.jpg" alt="" class="wp-image-39019" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2-300x204.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2-768x522.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou2-600x408.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3.jpg"><img loading="lazy" decoding="async" width="1024" height="667" data-id="39020" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3.jpg" alt="" class="wp-image-39020" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3-300x195.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3-768x500.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf3-mou3-600x391.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</figure>
+
+
+
+<p><em>Les mousses et lichens qui poussent sur les arbres (épiphytes) ont un fort pouvoir « d&rsquo;éponge » et s&rsquo;imbibent d&rsquo;eau lors des précipitations et du ruissellement le long des branches et troncs ; ils interceptent ainsi une aprt non négligeable de l&rsquo;eau. </em></p>
+
+
+
+<p>Les essences dotées d’une surface foliaire importante ont généralement des pertes par interception plus élevées : les gouttes d’eau traversent plus lentement leur feuillage pour atteindre le sol. Les pertes sont souvent bien plus importantes chez les conifères que chez la plupart des feuillus, en raison de la densité très élevée de leur feuillage (aiguilles) et du fait qu’ils conservent ce feuillage tout au long de l’hiver. Chez les feuillus, les pertes par interception sont nettement plus élevées durant la saison de végétation (feuillage déployé) qu’après la chute des feuilles. En hiver, la pluie traverse le couvert des feuillus en n’entrant très peu en contact avec les branches ; la neige qui tombe s’accumule principalement dans les fourches des grosses branches ; une grande partie finit par atteindre le sol sous l’effet du vent, de la gravité ou de la fonte. Le fait que le poids de la neige puisse briser la cime des feuillus lorsqu’ils sont en feuilles, mais pas après la chute de celles-ci, témoigne des différences de capacité d’interception entre un couvert végétal feuillu ou défolié.</p>
+
+
+
+<h2 class="wp-block-heading">Pertes par évapotranspiration</h2>
+
+
+
+<p><strong>L’évaporation</strong> représente une «&nbsp;perte&nbsp;» d’humidité pour un bassin versant (tout comme la sublimation de la neige&nbsp;: voir ci-dessus). L’eau peut s’évaporer depuis n’importe quelle surface. En forêt, la litière de feuilles mortes, brindilles et autres débris au sol (voir les <a href="https://www.zoom-nature.fr/la-litiere-de-feuilles-mortes-un-tapis-vital-pour-la-foret/" title="">chroniques</a>) forme un écran protecteur contre le rayonnement solaire et réduit les échanges d’air sol/atmosphère ; elle limite efficacement l’évaporation à partir du sol.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1.jpg"><img loading="lazy" decoding="async" width="1024" height="763" data-id="39022" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1.jpg" alt="" class="wp-image-39022" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1-300x224.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1-768x572.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-1-600x447.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Feuille de Buis avec l&rsquo;épiderme enlevé (microscope) avec les stomates </figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2.jpg"><img loading="lazy" decoding="async" width="1024" height="695" data-id="39023" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2.jpg" alt="" class="wp-image-39023" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2-300x204.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2-768x521.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf4-2-600x407.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Chaque stomate a une ouverture en travers qui peut s&rsquo;ouvrir et se fermer </figcaption></figure>
+</figure>
+
+
+
+<p>La <strong>transpiration</strong> est un autre mécanisme de perte d’humidité pour un bassin-versant. L’eau s’évapore par les stomates (minuscules orifices foliaires assurant les échanges gazeux), suite au déplacement de l’humidité du sol depuis les racines vers le reste de l’arbre. Pour que la transpiration ait lieu, de l&rsquo;humidité doit être présente dans les couches supérieures du sol, là où se concentrent les racines absorbantes. Dans les forêts, la transpiration est à l&rsquo;origine de pertes en eau bien plus importantes que tout autre mécanisme du cycle hydrologique. Un seul arbre adulte peut transpirer des dizaines, voire des centaines de litres d&rsquo;eau par jour, en fonction de la disponibilité en eau dans le sol. Dans une étude mondiale sur la consommation en eau de la végétation, on a mesuré que des arbres ayant un diamètre d&rsquo;au moins 51 cm transpiraient en moyenne 265 litres par jour.</p>
+
+
+
+<p>Évaporation et transpiration reposent sur les mêmes processus physiques, i.e. la transformation de l&rsquo;eau liquide en vapeur d’eau rejetée&nbsp;: elles entraînent toutes les deux une perte d&rsquo;eau au sein d&rsquo;un bassin versant. On les regroupe souvent sous le terme « <strong>d’évapotranspiration</strong> » dans le cycle hydrologique.</p>
+
+
+
+<p>Les taux d’évaporation et de transpiration varient considérablement en fonction de nombreux facteurs. Des températures plus élevées entraînent généralement une augmentation de l’évapotranspiration, sauf si l’humidité du sol est limitée. Dans ce cas, la transpiration peut en réalité diminuer&nbsp;: les stomates des feuilles se ferment lorsque le sol subit un stress hydrique. Si le déficit en eau du sol se prolonge, un flétrissement et une chute prématurée des feuilles peuvent survenir.</p>
+
+
+
+<p>Les différentes expositions (orientation par rapport au soleil) reçoivent des quantités variables de rayonnement solaire et de chaleur ; l’évaporation et la transpiration augmentent dans l’ordre croissant du nord à l’est, à l’ouest, puis au sud. Une humidité relative plus faible peut également contribuer à accroître l’évaporation et la transpiration, car l’air sec peut absorber plus d’humidité qu’un air plus humide à température égale. Ainsi, l’évaporation et la transpiration se réduisent fortement lors des épisodes pluvieux, lorsque l’air est saturé en eau.</p>
+
+
+
+<p>Les taux d’évaporation peuvent aussi augmenter sous l’effet du vent, qui favorise le passage de l’eau liquide à l’état gazeux (vapeur d’eau). Surtout, il déplace l’air humide situé près de la source d’eau et le remplace par un air plus sec. De même, lorsque les plantes transpirent, une fine couche limite d’air entourant les feuilles se sature en vapeur d’eau ; si le vent chasse cette couche humide pour la remplacer par un air plus sec, l’évaporation au niveau des stomates s’intensifiera.</p>
+
+
+
+<p>La transpiration nécessite de l’énergie solaire et des feuilles fonctionnelles&nbsp;: elle change donc complètement entre la période de repos végétatif et la saison de croissance. Chez les feuillus, la transpiration diminue durant la sénescence des feuilles (voir la <strong>chronique</strong>) et cesse complètement après leur chute. Les conifères qui conservent leurs aiguilles toute l’année continuent à transpirer durant l’hiver, mais avec des taux nettement plus faibles en raison de la durée plus courte des journées, d’un apport énergétique solaire réduit et de températures plus basses. Le gel de la couche superficielle du sol peut également entraver l’absorption d’humidité par les racines.</p>
+
+
+
+<h2 class="wp-block-heading">Pores du sol</h2>
+
+
+
+<p>L’infiltration des précipitations dans le sol ne garantit pas pour autant que cette humidité sera accessible aux plantes. Pour être utilisable, cette humidité doit être retenue dans des pores de petite taille&nbsp;: des <strong>micropores</strong>, espaces vides situés entre les <strong>particules</strong> ou les <strong>agrégats</strong> (amas de particules) du sol. Ils stockent la principale réserve d’humidité pour les plantes et en sont la seule source entre deux épisodes de précipitations. L’humidité présente dans les micropores est maintenue par des forces d’adhésion entre les particules ou les agrégats du sol&nbsp;: ceci empêche l’eau de circuler librement sous l’effet de la gravité.</p>
+
+
+
+<p>L’eau contenue dans les micropores se déplace uniquement en réponse à des variations de l’humidité du sol. Ainsi, à mesure que le sol s’assèche (par exemple, absorption d’eau par la végétation), l’humidité peut migrer des zones les plus humides vers les zones plus sèches, sous l’action des forces d’adhésion entre l’eau et les particules du sol. On observe en pratique ce processus de remontée de l’eau dans le terreau des plantes en pot lorsque celles-ci sont arrosées par le bas. (voir aussi la <a href="https://www.zoom-nature.fr/les-arbres-face-aux-secheresses/" title="">chronique</a> sur les arbres et l’eau)</p>
+
+
+
+<p>La majeure partie des pores présents dans la plupart des sols sont des micropores. Leur prédominance dans la rétention de l&rsquo;humidité du sol est cruciale pour maintenir une certaine teneur en eau, en dehors des périodes de précipitations ou de fonte des neiges. Sans ces micropores, la majeure partie des précipitations s&rsquo;écoulerait rapidement hors du sol, entraînant le développement de communautés végétales adaptées à la sécheresse&nbsp;: une telle situation exclurait, dans une large mesure, la présence d&rsquo;arbres forestiers.</p>
+
+
+
+<p>Des pores de plus grande taille sont aussi présents dans les sols&nbsp;: ce sont les <strong>mésopores</strong> et les <strong>macropores</strong> ; contrairement aux micropores, ils permettent une circulation libre de l&rsquo;eau sous l&rsquo;effet de la gravité. Cette perte rapide d&rsquo;eau survient pendant ou immédiatement après des épisodes de précipitations ou de fonte des neiges. L&rsquo;eau contenue dans ces «&nbsp;grands pores&nbsp;» contribue donc peu à soutenir la transpiration des plantes : elle migre en effet au-delà de la zone racinaire ou quitte le sol avant de pouvoir être utilisée par la végétation&nbsp;; elle rejoint les cours d’eau ou les nappes souterraines. Ces «&nbsp;grands pores&nbsp;» se forment sous l&rsquo;effet du retrait et du gonflement des argiles, des cycles de gel et de dégel, de l&rsquo;altération chimique des minéraux, de la décomposition des racines, de l&rsquo;activité d&rsquo;animaux fouisseurs ou d&rsquo;insectes, de la présence de vers de terre, &#8230;</p>
+
+
+
+<p>Les plus grands pores atteignent un diamètre de plusieurs centimètres ; on peut les voir sur des coupes de sol. La taille et la connectivité de ces «&nbsp;grands&nbsp;» pores déterminent le devenir de l&rsquo;eau qui s’écoule par gravité. S’ils sont fortement interconnectés, des volumes importants d&rsquo;eau peuvent être transportés rapidement sur des profondeurs relativement grandes. Cependant, ils peuvent au contraire présenter des interruptions irrégulières. Dans ce cas, l&rsquo;eau peut s&rsquo;accumuler au sein des pores, puis se diffuser lentement vers les pores voisins plus petits. Ce mécanisme contribue à alimenter les réserves en eau à plus long terme dans les micropores.</p>
+
+
+
+<h2 class="wp-block-heading">Nappes et aquifères</h2>
+
+
+
+<p>Le déplacement des précipitations au sein des «&nbsp;grands&nbsp;» pores, bien connectés verticalement dans toute la hauteur du sol, constitue le mécanisme principal d’alimentation des eaux souterraines&nbsp;: c’est la <strong>recharge des nappes</strong>. Les eaux souterraines sont présentes dans tous les types de roche-mère situés sous le sol&nbsp;; elles ne circulent que rarement sous forme de cours d’eau ou de rivières souterraines (sous-sol calcaires).</p>
+
+
+
+<p>Dans la plupart des contextes géologiques, les eaux souterraines occupent et parcourent de petites fractures et des vides (mm à cm) au sein de la roche. On appelle <strong>eaux souterraines</strong> les zones du sous-sol où roche-mère/sol sont saturés&nbsp;: toutes les fractures et vides sont alors remplis d’eau. La roche/sol qui retient ces eaux est un <strong>aquifère</strong>, et la surface supérieure de cette zone saturée constitue la <strong>nappe phréatique</strong>. Elle marque la limite entre la zone saturée et la zone non saturée située au-dessus, où les fractures et les vides contiennent à la fois de l’eau et de l’air.</p>
+
+
+
+<p>Les aquifères souterrains situés relativement près de la surface du sol ont tendance à être de petite taille ce sont des <strong>aquifères saisonniers ou locaux</strong>. L&rsquo;eau provient généralement de précipitations relativement récentes. Les aquifères situés dans la roche-mère profonde sont souvent beaucoup plus vastes ; ce sont les <strong>aquifères régionaux</strong>. Ils peuvent s&rsquo;étendre sous plusieurs bassins versants, petits ou grands. Ils renferment de grandes quantités d&rsquo;eau ancienne (de quelques dizaines à plusieurs milliers d&rsquo;années). Ils sont souvent des sources d&rsquo;eau essentielles pour l&rsquo;alimentation en eau potable, l&rsquo;irrigation et les usages industriels.</p>
+
+
+
+<h2 class="wp-block-heading">Vers les cours d’eau …</h2>
+
+
+
+<p>Les eaux souterraines alimentent également les cours d&rsquo;eau ; elles assurent le <strong>débit de base</strong>&nbsp;: la part du débit d&rsquo;un cours d&rsquo;eau ne provenant ni des précipitations récentes ni de la fonte des neiges. Ce débit de base existe là où la nappe phréatique recoupe le lit des cours d&rsquo;eau locaux. Quand les périodes sans précipitations ou sans fonte des neiges prédominent, ce débit de base devient la principale source d&rsquo;alimentation des cours d&rsquo;eau.</p>
+
+
+
+<p>Le <strong>débit de crue</strong> résulte, lui, directement des précipitations ou de la fonte des neiges. Cet apport se fait par le biais d&rsquo;écoulements souterrains empruntant les «&nbsp;grands&nbsp;» pores du sol. Dans la majorité des bassins versants forestiers, bon nombre de ces pores se situent directement au-dessus de la roche-mère ou de couches de sol à faible perméabilité. L’eau est transmise verticalement vers le bas jusqu’à la couche imperméable, puis s’écoule à la surface supérieure de celle-ci jusqu’à rejoindre un cours d’eau ou un plan d’eau.</p>
+
+
+
+<p>Une partie des précipitations peut tomber directement dans un cours d’eau ou un plan d’eau&nbsp;: ce sont des <strong>précipitations directes ou d’interception</strong>. Elles peuvent contribuer à l’écoulement de crue, mais leur apport total représente, en moyenne, moins de 10 % de l’écoulement global. Comme les micropores retiennent fortement l’humidité du sol (voir ci-dessus), ils ne contribuent pas à l’alimentation des cours d’eau.</p>
+
+
+
+<p>Lors d’un épisode de crue, seules de petites portions du bassin versant participent activement au ruissellement, mais de nouvelles zones s’y ajoutent de proche en proche tout au long de l’événement. Les zones actives pour le ruissellement se situent soit à proximité immédiate des cours d’eau (là où le sol était déjà très humide avant l’épisode pluvieux), soit dans des secteurs où le sol, peu profond, se sature rapidement et libère de l’eau.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1.jpg"><img loading="lazy" decoding="async" width="1024" height="658" data-id="39024" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1.jpg" alt="" class="wp-image-39024" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1-300x193.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1-768x494.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-1-600x386.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Après un orage, cette culture ne retient pas l&rsquo;eau de ruissellement car le sol est nu entre les pieds de maïs</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2.jpg"><img loading="lazy" decoding="async" width="1024" height="648" data-id="39025" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2.jpg" alt="" class="wp-image-39025" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2-300x190.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2-768x486.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf5-2-600x380.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Tassement des sols sous l&rsquo;effet du passage des engins agricoles : stagnation de l&rsquo;eau qui ne s&rsquo;infiltre plus</figcaption></figure>
+</figure>
+
+
+
+<p>Dans les bassins versants non dominés par des forêts, la formation du débit des cours d’eau peut s’opérer très différemment. Ainsi, dans les paysages agricoles, le travail du sol peut entraîner la formation d’une couche compactée, 15 à 20 cm sous la surface (<strong>semelle de labour</strong>) juste en dessous de la profondeur atteinte par les charrues. Lorsque l’eau s’infiltre dans le sol, sa progression verticale peut être freinée par cette «&nbsp;semelle&nbsp;»,&nbsp;: elle tend alors à s’écouler latéralement à faible profondeur, selon un écoulement souterrain relativement rapide, faisant gonfler le débit de cours d’eau. Les réseaux de drainage à base de tuyaux perforés enterrés produisent un effet similaire : durant la période de repos végétatif, l’eau présente en surface du sol est rapidement acheminée, via ces drains, vers des fossés ou de petits cours d’eau. Dans les bassins versants urbanisés, les possibilités d’infiltration des précipitations dans le sol sont plus réduites&nbsp;du fait de vastes surfaces imperméabilisées (rues, parkings, toitures). Les réseaux de drainage urbain orientent l’écoulement directement vers les cours d’eau, provoquant ainsi une augmentation très rapide du débit, pouvant aboutir à des inondations localisées. Localement, des <strong>bassins de rétention</strong> (ou bassins d’eaux pluviales) sont aménagés pour stocker temporairement ce ruissellement.</p>
+
+
+
+<h2 class="wp-block-heading">Pérennes/Intermittents/Éphémères</h2>
+
+
+
+<p>Le débit de base (l’écoulement) est un élément déterminant pour distinguer trois types de cours d&rsquo;eau. Les <strong>cours d&rsquo;eau pérennes </strong>présentent un débit de base tout au long de l&rsquo;année&nbsp;: ils sont alimentés par des aquifères souterrains régionaux. Les <strong>cours d&rsquo;eau intermittents</strong> reçoivent également des apports depuis des nappes souterraines, faisant partie d’aquifères saisonniers plus restreints. Ils ne connaissent un écoulement en surface qu’une partie de l’année&nbsp;: généralement de 5 à 9 mois, quand la nappe phréatique saisonnière alimente le lit du cours d’eau. Il arrive un stade où la nappe phréatique saisonnière descend entièrement sous le lit du cours d’eau intermittent ; l’écoulement en surface disparaît alors jusqu’à ce que l’aquifère se recharge. Les <strong>cours d’eau éphémères</strong> ne coulent que pendant ou immédiatement après des épisodes de précipitations ou de fonte des neiges. L’eau provient alors de l’humidité du sol (écoulements dans les «&nbsp;grands&nbsp;» pores) ou d’un ruissellement de surface. Les eaux souterraines ne contribuent jamais à l’écoulement car la nappe phréatique se situe toujours en dessous du lit du cours d’eau.</p>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1.jpg"><img loading="lazy" decoding="async" width="1024" height="584" data-id="39026" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1.jpg" alt="" class="wp-image-39026" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1-300x171.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1-768x438.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-1-600x342.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2.jpg"><img loading="lazy" decoding="async" width="1024" height="672" data-id="39027" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2.jpg" alt="" class="wp-image-39027" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2-300x197.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2-768x504.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/bvf6-2-600x394.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+</figure>
+
+
+
+<p><em>Avec la crise climatique en cours, de nombreux ruisseaux forestiers de tête de bassin, pérennes il y a encore quelques décennies, deviennent intermittents : ils s&rsquo;assèchent dès la fin du printemps. </em></p>
+
+
+
+<p>Bien que les épisodes pluvieux ou la fonte des neiges alimentent les cours d’eau éphémères, un écoulement en surface ne se produit pas nécessairement à chaque événement dans tous les lits éphémères. Certains commencent à s’écouler rapidement lors de la plupart de tels événements tandis que d’autres ne s’écoulent que rarement (sol saturé ou presque en eau). Dans la plupart des bassins versants forestiers, les cours d’eau éphémères représentent une part très importante du réseau hydrographique : souvent, leur longueur cumulée dépasse celle des cours d’eau intermittents et pérennes réunis.</p>
+
+
+
+<p>Les terrains calcaires font exception à cette règle : leur forte perméabilité, avec souvent des cavités souterraines (dissolution), empêche le déplacement latéral des eaux de ruissellement nécessaire à la formation des cours d’eau éphémères&nbsp;; l’eau peut s’infiltrer rapidement en profondeur dans la roche-mère pour rejoindre les eaux souterraines, qui alimentent ensuite les cours d’eau pérennes ou intermittents.</p>
+
+
+
+<p>Ces trois types distincts sont en fait souvent des tronçons différents, d’un même cours d’eau. En règle générale, les cours éphémères se situent dans les zones les plus en amont : petits chenaux bien délimités, légères traces d’érosion du sol ou de déplacement de débris végétaux à la surface du sol. En raison de longues périodes sans écoulement, ces tronçons éphémères ne permettent pas le développement d’une vie aquatique, ou n’abritent qu’une faune aquatique très limitée et hautement spécialisée.</p>
+
+
+
+<p>Les tronçons éphémères évoluent généralement, vers l’aval, en tronçons intermittents avec un lit bien formé, mais souvent étroit. &nbsp;Ces tronçons intermittents ne peuvent pas abriter de poissons tout au long de l’année mais ils leur offrent parfois un refuge durant les périodes avec des débits très élevés ou des conditions défavorables (ex&nbsp;: forte concentration en sédiments lors d’épisodes de ruissellement intense). Les poissons pénètrent dans ces tronçons intermittents pour de courtes durées, puis regagnent les tronçons permanents à mesure que le niveau de l’eau baisse. Les tronçons intermittents accueillent toutefois d’autres animaux (escargots, nombreux insectes aquatiques) adaptés à l’alternance écoulement/assèchement.</p>
+
+
+
+<p>Les tronçons permanents, avec un lit bien défini, se situent généralement en aval des tronçons intermittents. Ils abritent des poissons et des macroinvertébrés aquatiques qui nécessitent une présence d’eau permanente. Il n’est pas rare de rencontrer des tronçons permanents au sein d’un cours d’eau par ailleurs intermittent, lorsque la roche mère, exposée dans le lit, permet à l’eau souterraine de resurgir en surface&nbsp;et de pénétrer alors dans le lit du tronçon pérenne&nbsp;; en période de sécheresse, elles s’infiltrent généralement dans le lit du cours d’eau plus en aval, au niveau du tronçon intermittent suivant.</p>
+
+
+
+<h2 class="wp-block-heading">Bibliographie</h2>
+
+
+
+<p>Journal of Contemporary Water Research &amp; Education Issue 154, P. 3-20, 2015 <strong>Fundamentals of Watershed Hydrology </strong>P. J. Edwards, K. W.J. Williard, and J. E. Schoonover.</p><p>The post <a href="https://www.zoom-nature.fr/le-fonctionnement-dun-bassin-versant-forestier/">Le fonctionnement d’un bassin versant forestier</a> first appeared on <a href="https://www.zoom-nature.fr">Zoom Nature</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>La dérive du vivant subaquatique dans les rivières</title>
 		<link>https://www.zoom-nature.fr/la-derive-du-vivant-subaquatique-dans-les-rivieres/</link>
 		
@@ -81,7 +453,7 @@
 
 
 
-<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg"><img fetchpriority="high" decoding="async" width="1024" height="464" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg" alt="" class="wp-image-38994" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-300x136.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-768x348.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-600x272.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg"><img loading="lazy" decoding="async" width="1024" height="464" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg" alt="" class="wp-image-38994" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-300x136.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-768x348.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der1-600x272.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
 
 
 
@@ -97,12 +469,12 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
-<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg"><img decoding="async" width="1024" height="656" data-id="38996" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg" alt="" class="wp-image-38996" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-300x192.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-768x492.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-600x384.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Ex. de filet à dérive utilisé au milieu d&rsquo;un fleuve (Dallana Garcia-Peña&nbsp;; C.C. 0 Public Domain)</figcaption></figure>
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-11 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg"><img loading="lazy" decoding="async" width="1024" height="656" data-id="38996" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg" alt="" class="wp-image-38996" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-300x192.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-768x492.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der3-600x384.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Ex. de filet à dérive utilisé au milieu d&rsquo;un fleuve (Dallana Garcia-Peña&nbsp;; C.C. 0 Public Domain)</figcaption></figure>
 
 
 
-<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png"><img decoding="async" width="565" height="400" data-id="38998" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png" alt="" class="wp-image-38998" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png 565w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7-300x212.png 300w" sizes="(max-width: 565px) 100vw, 565px" /></a><figcaption class="wp-element-caption">Filet à dérive utilisé en rivière peu profonde (Jo Opdyke Wilhelm&nbsp;; E. Dorfmeier Public domain)</figcaption></figure>
+<figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png"><img loading="lazy" decoding="async" width="565" height="400" data-id="38998" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png" alt="" class="wp-image-38998" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7.png 565w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/der7-300x212.png 300w" sizes="(max-width: 565px) 100vw, 565px" /></a><figcaption class="wp-element-caption">Filet à dérive utilisé en rivière peu profonde (Jo Opdyke Wilhelm&nbsp;; E. Dorfmeier Public domain)</figcaption></figure>
 </figure>
 
 
@@ -268,7 +640,7 @@
 
 
 
-<p>Durant la même période que celle de la réalisation de ce programme, deux des coautrices ont par ailleurs mené un autre projet très innovant, lui aussi basé sur le croisement de la science et des arts, pour sensibiliser au «&nbsp;monde sous l’eau*&nbsp;», en grande partie invisible. Cette chronique relate la génèse de ce projet et les productions artistiques incroyables qui en sont issues.</p>
+<p>Durant la même période que celle de la réalisation de ce programme, deux des coautrices ont par ailleurs mené un autre projet très innovant, lui aussi basé sur le croisement de la science et des arts, pour sensibiliser au « monde sous l’eau* », en grande partie invisible. Cette chronique relate la genèse de ce projet et les productions artistiques incroyables qui en sont issues.</p>
 
 
 
@@ -310,7 +682,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-2 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-12 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1.jpg"><img loading="lazy" decoding="async" width="798" height="768" data-id="38980" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1.jpg" alt="" class="wp-image-38980" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1.jpg 798w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1-300x289.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1-768x739.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll1-600x577.jpg 600w" sizes="(max-width: 798px) 100vw, 798px" /></a></figure>
 
 
@@ -324,7 +696,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-3 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-13 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3.jpg"><img loading="lazy" decoding="async" width="781" height="768" data-id="38982" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3.jpg" alt="" class="wp-image-38982" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3.jpg 781w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3-300x295.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3-768x755.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3-600x590.jpg 600w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll3-50x50.jpg 50w" sizes="(max-width: 781px) 100vw, 781px" /></a><figcaption class="wp-element-caption">Blennie x Merle noir </figcaption></figure>
 
 
@@ -338,7 +710,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-14 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4.jpg"><img loading="lazy" decoding="async" width="777" height="768" data-id="38983" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4.jpg" alt="" class="wp-image-38983" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4.jpg 777w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4-300x297.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4-768x759.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4-600x593.jpg 600w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/coll4-50x50.jpg 50w" sizes="(max-width: 777px) 100vw, 777px" /></a><figcaption class="wp-element-caption">Stag(cerf) x Whale (baleine)</figcaption></figure>
 
 
@@ -417,7 +789,7 @@
 
 
 
-<p>L’une des autrices de cette publication a par ailleurs rédigé un court essai sur le thème « être sous l’eau » : nous publions ici la traduction qui éclaire la démarche du projet. </p>
+<p>L’une des autrices de cette publication a par ailleurs rédigé un court essai sur le thème «&nbsp;être sous l’eau&nbsp;» : nous publions ici la traduction qui éclaire la démarche du projet. </p>
 
 
 
@@ -554,7 +926,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-5 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-15 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livr.jpg"><img loading="lazy" decoding="async" width="596" height="640" data-id="38969" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livr.jpg" alt="" class="wp-image-38969" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livr.jpg 596w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livr-279x300.jpg 279w" sizes="(max-width: 596px) 100vw, 596px" /></a><figcaption class="wp-element-caption">Le livre</figcaption></figure>
 
 
@@ -610,7 +982,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-16 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1.jpg"><img loading="lazy" decoding="async" width="1024" height="463" data-id="38971" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1.jpg" alt="" class="wp-image-38971" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1-300x136.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1-768x347.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-livre1-600x271.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
 
 
@@ -628,7 +1000,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-7 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-17 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-large"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ.jpg"><img loading="lazy" decoding="async" width="1024" height="500" data-id="38962" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ.jpg" alt="" class="wp-image-38962" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ-300x146.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ-768x375.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-activ-600x293.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a></figure>
 
 
@@ -690,7 +1062,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-8 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-18 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-gloss1.jpg"><img loading="lazy" decoding="async" width="475" height="640" data-id="38965" src="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-gloss1.jpg" alt="" class="wp-image-38965" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-gloss1.jpg 475w, https://www.zoom-nature.fr/wp-content/uploads/2026/12/riv-gloss1-223x300.jpg 223w" sizes="(max-width: 475px) 100vw, 475px" /></a></figure>
 
 
@@ -792,7 +1164,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-9 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-19 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1.jpg"><img loading="lazy" decoding="async" width="1024" height="770" data-id="38937" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1.jpg" alt="" class="wp-image-38937" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1-300x226.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1-768x578.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-bous1-600x451.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Foule de bousiers dans du crottin de cheval sur une allée forestière : une ressource très profitable ! </figcaption></figure>
 
 
@@ -810,7 +1182,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-10 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-20 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1.jpg"><img loading="lazy" decoding="async" width="1024" height="636" data-id="38947" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1.jpg" alt="" class="wp-image-38947" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1-300x186.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1-768x477.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-int1-600x373.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Rollier venant de capturer un bousier (Bernard DUPONT&nbsp;; C.C. 2.0)</figcaption></figure>
 
 
@@ -828,7 +1200,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-11 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-21 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1.jpg"><img loading="lazy" decoding="async" width="1024" height="656" data-id="38954" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1.jpg" alt="" class="wp-image-38954" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1-300x192.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1-768x492.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-stur1-600x384.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Etourneaux sansonnets au milieu du bétail</figcaption></figure>
 
 
@@ -842,7 +1214,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-12 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-22 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1.jpg"><img loading="lazy" decoding="async" width="1024" height="707" data-id="38935" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1.jpg" alt="" class="wp-image-38935" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1-300x207.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1-768x530.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-berg1-600x414.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">La bergeronnette grise fréquente souvent les pâtures avec du bétail </figcaption></figure>
 
 
@@ -856,7 +1228,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-13 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-23 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc.jpg"><img loading="lazy" decoding="async" width="1024" height="750" data-id="38940" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc.jpg" alt="" class="wp-image-38940" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc-300x220.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc-768x563.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-choc-600x439.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Chocards à bec jaune se nourrissant dans un alpage </figcaption></figure>
 
 
@@ -870,7 +1242,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-14 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-24 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2.jpg"><img loading="lazy" decoding="async" width="1024" height="757" data-id="38942" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2.jpg" alt="" class="wp-image-38942" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2-300x222.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2-768x568.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo2-600x444.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Bouses anciennes démantelées probablement par des oiseaux </figcaption></figure>
 
 
@@ -884,7 +1256,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-15 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-25 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3.jpg"><img loading="lazy" decoding="async" width="1024" height="728" data-id="38943" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3.jpg" alt="" class="wp-image-38943" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3-300x213.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3-768x546.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-demo3-600x427.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Autres exemples de bouses « piochées » par des oiseaux (probablement ?)</figcaption></figure>
 
 
@@ -902,7 +1274,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-16 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-26 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2.jpg"><img loading="lazy" decoding="async" width="1024" height="715" data-id="38952" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2.jpg" alt="" class="wp-image-38952" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2-300x209.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2-768x536.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-pge2-600x419.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">La pie-grièche écorcheur, passereau prédateur au bec crochu, se poste souvent sur les piquets de clôture des prés pâturés</figcaption></figure>
 
 
@@ -940,7 +1312,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-17 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-27 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1.jpg"><img loading="lazy" decoding="async" width="1024" height="764" data-id="38949" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1.jpg" alt="" class="wp-image-38949" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1-300x224.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1-768x573.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-mamm1-600x448.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Deux exemples de bouses anciennes probablement grattées et exploitées par des mammifères : sangliers ? blaireau ?</figcaption></figure>
 
 
@@ -1024,7 +1396,7 @@
 
 
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-18 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-28 is-layout-flex wp-block-gallery-is-layout-flex">
 <figure class="wp-block-image size-full"><a href="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1.jpg"><img loading="lazy" decoding="async" width="1024" height="729" data-id="38945" src="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1.jpg" alt="" class="wp-image-38945" srcset="https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1.jpg 1024w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1-300x214.jpg 300w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1-768x547.jpg 768w, https://www.zoom-nature.fr/wp-content/uploads/2026/11/pred-his1-600x427.jpg 600w" sizes="(max-width: 1024px) 100vw, 1024px" /></a><figcaption class="wp-element-caption">Scarabées Histéridés observés au niveau de bouses de vache </figcaption></figure>
 
 
@@ -1128,316 +1500,6 @@
 		
 		
 			</item>
-		<item>
-		<title>Effets de l’environnement sur les traits des Bousiers</title>
-		<link>https://www.zoom-nature.fr/traits-de-reponse-des-bousiers-a-lenvironnement/</link>
-		
-		<dc:creator><![CDATA[Gérard GUILLOT]]></dc:creator>
-		<pubDate>Tue, 17 Nov 2026 16:46:08 +0000</pubDate>
-				<category><![CDATA[Insectes coprophages]]></category>
-		<guid isPermaLink="false">https://www.zoom-nature.fr/?p=38928</guid>
-
-					<description><![CDATA[<p>15/11/2026 L’écologie fonctionnelle (voir l’encart ci-dessous) ou écologie basée sur les traits (et non plus [&#8230;]</p>
-<p>The post <a href="https://www.zoom-nature.fr/traits-de-reponse-des-bousiers-a-lenvironnement/">Effets de l’environnement sur les traits des Bousiers</a> first appeared on <a href="https://www.zoom-nature.fr">Zoom Nature</a>.</p>]]></description>
-										<content:encoded><![CDATA[<p>15/11/2026 L’écologie fonctionnelle (voir l’encart ci-dessous) ou écologie basée sur les traits (et non plus sur les espèces) s’est imposée comme une approche bien plus pertinente pour comprendre les écosystèmes, leur fonctionnement et leur évolution notamment face au changement climatique. Les recherches et publications sur l’écologie des bousiers se sont intensifiées, suivant de plus en plus cette approche.</p>
-
-
-
-<p>En 2023, une équipe internationale de treize experts «&nbsp;ès-bousiers&nbsp;» a publié une remarquable synthèse intitulée (traduction) «&nbsp;<em>Un cadre fondé sur les traits pour l’écologie fonctionnelle des bousiers</em>&nbsp;». Elle explore l’écologie des bousiers selon plusieurs directions&nbsp;; cette première chronique rapporte les différents traits de réponses des bousiers à leur environnement, c’est-à-dire comment l&rsquo;environnement agit sur ces êtres vivants et les sélectionnent. <a href="https://www.zoom-nature.fr/ecologie-fonctionnelle-des-bousiers-effets-sur-le-fonctionnement-des-ecosystemes/" title="">Une seconde chronique</a>, inspirée de cette étude et d’une autre revue de synthèse antérieure fera le point sur les effets des bousiers sur le fonctionnement des écosystèmes, autrement dit leurs nombreuses et très importantes fonctions écologiques.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p><strong>Approche fonctionnelle</strong></p>
-
-
-
-<p>L’écologie fonctionnelle ou «&nbsp;écologie basée sur les traits » permet de mieux comprendre les réponses des espèces à leur environnement, ainsi que leurs effets sur le fonctionnement des écosystèmes (processus écosystémiques*). Les traits (biologiques) sont des caractéristiques (morphologiques, physiologiques, phénologiques* ou comportementales), mesurables au niveau individuel. Cette approche basée sur les traits cherche à appréhender les conséquences des changements environnementaux en étudiant le lien entre les traits et la performance individuelle (valeur sélective*), afin de déterminer comment les espèces réagissent à ces changements et, en retour, influencent les processus écosystémiques.</p>
-
-
-
-<p>Une telle approche permet de mieux comprendre la relation entre la biodiversité (l’ensemble du Vivant) et le fonctionnement des écosystèmes au lieu de ne considérer que les espèces ; elle permet d’explorer les mécanismes sous-jacents et de comparer différentes régions et différentes espèces.</p>
-
-
-
-<p>*Valeur sélective&nbsp;: la capacité d&rsquo;un individu à survivre et à transmettre ses gènes aux générations suivantes (se reproduire)&nbsp;dans un environnement donné ; elle mesure la sélection naturelle</p>
-
-
-
-<p>*Phénologique&nbsp;: l&rsquo;apparition des événements périodiques dans les cycles de vie desd êtres vivants, selon les variations saisonnières du climat.</p>
-
-
-
-<p>*Processus écosystémiques&nbsp;: interactions et grands flux liant les êtres vivants à leur environnement (production primaire, cycle des nutriments, décomposition, flux d’énergie, pollinisation, dispersion, épuration naturelle de l’eau, …).</p>
-</blockquote>
-
-
-
-<h2 class="wp-block-heading">Groupe fonctionnel</h2>
-
-
-
-<p>Les bousiers (Coléoptères Scarabéidés), sont un groupe pour lequel l’utilisation des traits suscite un intérêt considérable&nbsp;: ces insectes principalement coprophages utilisent les excréments de mammifères herbivores comme ressource (adultes et/ou larves). En plus de participer à la décomposition des excréments, ils les dispersent horizontalement et verticalement dans les sols et les paysages, jouant ainsi un rôle crucial en recyclant des nutriments et en stimulant la productivité végétale.</p>
-
-
-
-<p>Les bousiers agissent comme des <a href="https://www.zoom-nature.fr/ingenieurs-de-lecosysteme/" title="">ingénieurs de l’écosystème</a> : leurs activités de creusement et de création de galeries ont des effets majeurs sur la structure physique et la composition chimique du sol. Ils mélangent la matière organique issue des excréments au sol minéral, favorisant ainsi la décomposition et la minéralisation des nutriments, tout en réduisant les émissions de gaz à effet de serre. De plus, ils contribuent à la dispersion des graines, à la régulation des mouches coprophages et des parasites du bétail, ainsi qu’au contrôle des ravageurs ; ils constituent également une ressource trophique pour les animaux insectivores, et certaines espèces agissent même en tant que pollinisateurs ou prédateurs.</p>
-
-
-
-<p>L’intérêt de l’approche fondée sur les traits pour l’écologie des bousiers est reconnu depuis longtemps&nbsp;: on les a classés depuis longtemps en cinq grands groupes fonctionnels basés sur la manière dont ils utilisent les excréments pour se nourrir et nicher. Ces groupes fonctionnels ont été souvent reliés aux variations dans la fonction écologique majeure d’élimination des excréments. Un trait comme la taille corporelle conditionne l’efficacité de celle-ci&nbsp;: il est donc associé avec les comportements de nidification et d’alimentation concernant les excréments.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p><strong>Cinq manières d’être bousier</strong></p>
-
-
-
-<p>On distingue cinq grandes stratégies de nidification, chacune ayant des répercussions sur le fonctionnement écologique&nbsp;:</p>
-
-
-
-<ul>
-<li>Les <strong>fouisseurs</strong> (paracoprides)&nbsp;: ils enfouissent des boulettes d’excréments avec leurs œufs (boulettes de nidification) dans des galeries verticales creusées dans le sol, à proximité immédiate du lieu de dépôt initial.</li>
-
-
-
-<li>Les <strong>rouleurs</strong> (télocoprides) transportent ces boulettes sur une certaine distance horizontalement, loin de la bouse originelle, avant de les enterrer sous la surface du sol.</li>
-
-
-
-<li>Les <strong>résidents</strong> (endocoprides) pondent directement au sein même de la masse d’excréments ou juste en-dessous, à l&rsquo;interface avec le sol ; leurs larves s&rsquo;y développent.</li>
-
-
-
-<li>Les <strong>résidents non nicheurs</strong> qui se nourrissent d’excréments sans pour autant construire de nids, ou qui nichent ailleurs (par exemple, au niveau des racines)</li>
-
-
-
-<li>les <strong>parasites de nids</strong> (kleptocoprides) qui nichent dans les boules confectionnées par d’autres espèces</li>
-</ul>
-</blockquote>
-
-
-
-<p>Les bousiers réagissent aussi bien aux conditions «&nbsp;climatiques (abiotiques) (t°, humidité) qu’aux interactions avec le vivant (biotiques) (prédation, compétition). La publication de synthèse identifie donc les traits impliqués dans ces réponses et souligne les principales relations entre trait et environnement&nbsp;; cette connaissance est indispensable pour prédire les réponses des communautés de bousiers face au bouleversement climatique en cours.&nbsp;</p>
-
-
-
-<h2 class="wp-block-heading">Température</h2>
-
-
-
-<p>Les espèces de bousiers diffèrent par leur tolérance thermique face à des conditions de chaleur ou de froid extrêmes. Par conséquent, elles réagissent à la température ambiante de diverses manières selon la latitude et l’altitude. Cela influe sur les périodes d’activité, la reproduction, la sélection de l’habitat, la composition des communautés et sur les répartitions géographiques.</p>
-
-
-
-<p>Les températures extrêmes du sol sont évitées en se déplaçant en vol vers des zones plus fraîches, en marchant vers d’autres (micro)habitats, en utilisant leurs boulettes de nidification comme refuges thermiques temporaires, ou encore en creusant plus profondément dans le sol. Le nid peut également être établi plus en profondeur afin de protéger les œufs et les larves de la chaleur en surface ; ces comportements peuvent toutefois entraîner une réduction de la taille et du nombre de boulettes de nidification, voire l’abandon de la tentative de reproduction.</p>
-
-
-
-<p>Par ailleurs, une tolérance thermique accrue (t° maximales critiques plus élevées), une taille corporelle plus importante et une pilosité réduite ont été associées à des températures ambiantes plus élevées. En outre, de nombreuses espèces sont capables de se réchauffer en activant rapidement leurs muscles alaires ou d’adopter des comportements spécifiques durant le vol pour dissiper la chaleur excédentaire.</p>
-
-
-
-<p>Avec le changement climatique, l’augmentation actuelle de la température annuelle moyenne a effectivement entraîné des décalages dans le timing des cycles (phénologie)&nbsp;: une ponte plus précoce, une accélération du développement larvaire ainsi que des déplacements d’aires de répartition. Mais on connaît toujours mal les limites thermiques supérieures des bousiers (le seuil au-delà duquel ils cessent de se reproduire) ce qui limite les prédictions quant à leurs réactions face au changement climatique.</p>
-
-
-
-<h2 class="wp-block-heading">Eau</h2>
-
-
-
-<p>Les insectes en général réagissent aux variations de l’air, du sol et de l’humidité dans le temps et selon les lieux. La dessiccation des excréments peut nuire au succès de la reproduction en entravant l’alimentation des larves (espèces résidentes surtout).</p>
-
-
-
-<p>Les bousiers réagissent rapidement aux variations de la disponibilité en eau en se dispersant vers des lieux plus favorables. Ils peuvent également adapter leur comportement&nbsp;: moduler le temps consacré à la reproduction ou la structure des galeries qu’ils creusent&nbsp;; ajuster leur calendrier saisonnier.</p>
-
-
-
-<p>À plus long terme, les variations de l’humidité du sol peuvent entraîner des changements dans les traits morphologiques et reproductifs, voire affecter le développement œuf-larve. Généralement, une plus grande taille corporelle procure une meilleure résistance à la dessiccation ; mais, les réponses physiologiques à la dessiccation varient selon les espèces et les individus, les femelles étant souvent plus résistantes que les mâles au sein d’une même espèce.</p>
-
-
-
-<p>Outre les réponses comportementales, les traits physiologiques s&rsquo;ajustent également en fonction des gradients d’humidité : ils permettent de réduire le taux de perte en eau et/ou de tolérer une telle perte dans des conditions plus sèches. Ils peuvent aussi accroître la tolérance aux conditions «&nbsp;sans oxygène&nbsp;» (hypoxie) propres aux bouses humides des milieux tropicaux ou très arrosés. Les bouses humides peuvent parfois atteindre une teneur en eau allant jusqu&rsquo;à 90 %, ce qui nécessite des adaptations spécifiques de la morphologie des pièces buccales pour extraire les fluides de la nourriture (voir la chronique sur l’alimentation des bousiers). La fréquence croissante des épisodes de sécheresse et d&rsquo;inondation, soumet et va soumettre les bousiers à des conditions de plus en plus extrêmes.</p>
-
-
-
-<h2 class="wp-block-heading">Propriétés du sol</h2>
-
-
-
-<p>Les propriétés physiques du sol (texture, structure, compacité) qui dépendent de la nature des particules (argile, limon et sable) peuvent influencer sa teneur en eau (voir ci-dessus) mais aussi les déplacements des bousiers dans le sous-sol. Certains sols sableux secs trop meubles ne permettent pas le creusement de galeries stables&nbsp;; dans des sols limoneux (compacts), le creusement demande beaucoup de temps et d’énergie. Ainsi, les variations des conditions du sol entraînent des ajustements au niveau de traits liés à la capacité de creusement&nbsp;:&nbsp; volume du prothorax (musculature)&nbsp;; forme et la taille des tibias (organes du fouissage)&nbsp;; comportement de nidification. Les conditions du sol peuvent influencer le temps consacré à la construction du nid chez les espèces du type fouisseur et rouleur&nbsp;: ceci se répercute sur la profondeur et la ramification des galeries, la distance entre le nid et la bouse, ou encore le déplacement de terre.</p>
-
-
-
-<p>Ces traits peuvent également varier en fonction des propriétés chimiques du sol qui influencent la structure du sol&nbsp;: pH&nbsp;; teneur en matière organique&nbsp;; salinité (étroitement liée à l’humidité du sol)&nbsp;; disponibilité en nutriments&nbsp;; activité microbienne. La tolérance à l’acidité et à la salinité du sol influe sur les performances des bousiers et, par conséquent, sur leur comportement de nidification et de creusement.</p>
-
-
-
-<h2 class="wp-block-heading">Ressources alimentaires</h2>
-
-
-
-<p>Les caractéristiques, la quantité, la qualité et les types de ressources alimentaires (excréments le plus souvent mais aussi parfois charognes, champignons ou détritus végétaux) varient considérablement au cours du temps dans de nombreux environnements, entraînant ainsi des changements dans le régime alimentaire des bousiers. Cela favorise des ajustements au niveau de certains traits liés à la localisation et à l’accès à la ressource (traits olfactifs ; taille des yeux, traits liés au déplacement et à la dispersion).</p>
-
-
-
-<p>La ​​quantité comme la qualité des excréments sont déterminantes pour le développement larvaire, la taille des adultes et la taille des cornes proportionnellement au corps chez les mâles qui en sont dotés. Bien que la plupart des bousiers et leurs larves présentent un régime alimentaire assez généraliste, certains manifestent des préférences alimentaires, y compris au sein d’une même espèce. Ceci s’accompagne d’adaptations des pièces buccales (passage d’une fonction de filtrage à une fonction de broyage) ainsi que de modifications des comportements de nidification et de creusement de galeries. Ces réponses de type comportemental peuvent entraîner des changements dans des traits liés au déplacement des excréments, tels que la longueur des pattes (allongées pour le roulage des boules) et la taille corporelle (en lien avec la quantité de ressources disponible).</p>
-
-
-
-<p>Par ailleurs, l&rsquo;activité reproductrice est influencée par la présence de pesticides et d&rsquo;ivermectines (médicaments antiparasitaires aux effets submortels) dans les excréments, ce qui affecte fortement la structure des communautés de bousiers et le fonctionnement des écosystèmes</p>
-
-
-
-<h2 class="wp-block-heading">Lumière</h2>
-
-
-
-<p>Les bousiers réagissent aux variations du rayonnement proche de l’infrarouge, de la lumière visible, des ultraviolets (UV) et de l&rsquo;intensité lumineuse. Le rayonnement UV peut endommager les tissus internes, entraînant une mortalité ou inhibant le développement.</p>
-
-
-
-<p>Même l&rsquo;agencement des couches de chitine de la «&nbsp;carapace&nbsp;» (exosquelette) se modifie selon ces rayonnements. Il détermine le taux de réchauffement par l&rsquo;absorption de différentes longueurs d&rsquo;onde lumineuses ce qui facilite l&rsquo;activité dans les milieux froids ; il génère également des couleurs et/ou des iridescences variées susceptibles d’atténuer les effets néfastes des UV ou influencer les interactions entre espèces.</p>
-
-
-
-<p>Les zones corporelles qui deviennent fluorescentes sous un rayonnement ultraviolet jouent un rôle dans la sélection sexuelle mais peuvent également attirer des prédateurs ou, au contraire, offrir une protection contre ces derniers. La lumière naturelle ou artificielle, polarisée ou non, sert de repère d’orientation pour la recherche de nourriture. Ceci s’accompagne de modifications morphologiques, notamment au niveau de la taille des yeux et du rapport entre les parties inférieure et supérieure de l’œil.</p>
-
-
-
-<p>Une meilleure résolution visuelle permet un atterrissage plus sûr directement sur les amas d’excréments, réduisant ainsi le risque de prédation. Une sensibilité visuelle accrue facilite l’évitement des obstacles lors des déplacements dans des conditions de faible luminosité.</p>
-
-
-
-<h2 class="wp-block-heading">Structure de la végétation</h2>
-
-
-
-<p>La structure de la végétation est un déterminant majeur de la diversité et de la composition des communautés de bousiers&nbsp;car elle affecte les conditions microclimatiques, la disponibilité des ressources et les caractéristiques du sol. Les conditions plus extrêmes et les variations microclimatiques propres aux milieux ouverts peuvent favoriser une plus grande diversité de traits physiologiques.</p>
-
-
-
-<p>De son côté, la complexité de la structure de la végétation influe sur les déplacements, les signaux sociaux et les sites de repos, ainsi que sur les traits morphologiques associés (taille du corps, des yeux et des ailes). La végétation complexe des forêts denses sélectionne des vols plus courts et une meilleure maniabilité ; cela se traduit par des ailes plus courtes et des yeux plus grands. Toutefois, les variations dans la forme des ailes peuvent également constituer une réponse aux contraintes liées à la recherche de nourriture en milieu forestier où les ressources (excréments) sont éphémères et très dispersées dans l’espace.</p>
-
-
-
-<p>La coloration des bousiers peut aussi être influencée par la structure de la végétation, sous l&rsquo;effet de pressions évolutives liées aux signaux sociaux ; l&rsquo;iridescence, par exemple, pourrait faciliter la détection des congénères (signal sexuel des mâles et choix du partenaire par les femelles) dans des habitats à végétation complexe, en raison de la variabilité des conditions.</p>
-
-
-
-<h2 class="wp-block-heading">Compétition</h2>
-
-
-
-<p>Les excréments de mammifères (ressource la plus exploitée) sont éphémères et répartis de manière hétérogène et aléatoire dans l’espace et le temps ; la compétition pour ces ressources constitue donc un facteur déterminant de la diversité des bousiers et de la structure de leurs communautés.</p>
-
-
-
-<p>La capacité à atteindre des excréments frais dépend des facultés de dispersion (selon la morphologie et la portance des ailes) ainsi que des capacités olfactives (surface des antennes). La compétition pour l&rsquo;accès à des sites de nidification et à des partenaires sexuels oriente la sélection des traits, favorisant ainsi une divergence d’aspect des sexes et une différenciation des niches écologiques.</p>
-
-
-
-<p>Les stratégies d&rsquo;exploitation des excréments ont favorisé l&rsquo;émergence de certains traits&nbsp;: forme corporelle allongée (creusement), surface dorsale de la tête et du prothorax&nbsp;; taille et forme des tibias. La compétition pour la nidification au sein même des amas d&rsquo;excréments entraîne des variations concernant les œufs (taille, nombre, survie), les larves (taille corporelle, durée de développement, survie) et les taux de ponte des femelles.</p>
-
-
-
-<p>Chez les bousiers fouisseurs, les cornes des mâles servent à défendre les terriers et à attirer les femelles ; leur taille et leur forme dépendent de la qualité du système immunitaire. Les bousiers parasites de nids présentent une forme particulière de compétition&nbsp;: une espèce parasite à la fois les ressources alimentaires et les soins parentaux (destinés aux larves) fournis par des adultes de la même espèce ou d&rsquo;une espèce différente.</p>
-
-
-
-<p>Les bousiers entrent également en concurrence avec d’autres organismes coprophages, notamment les mouches, dont les larves éclosent plus tôt et se développent plus rapidement que celles des espèces résidentes.</p>
-
-
-
-<p>Plusieurs stratégies ont été avancées pour expliquer comment les bousiers évitent que leurs nids ne soient infestés par des bousiers parasites ou des insectes parasites, qui exploitent les réserves de nourriture accumulées. Il s’agit notamment d’une divergence dans les périodes d’activité — qu’elles soient saisonnières ou journalières — entraînant une asynchronie entre l’hôte et le parasite, ainsi que de l’évitement des microhabitats où la probabilité de parasitisme est plus élevée. En cas d’infestation, des signaux sensoriels pourraient jouer un rôle déterminant dans la détection des parasites&nbsp;; celle-ci peut déclencher diverses réponses&nbsp;: abandon du nid&nbsp;; augmentation de la taille de la ponte (ce qui atténue l’impact du parasite)&nbsp;; multiplication du nombre de nids avec réduction de la taille de chaque ponte, une manière de répartir les risques.</p>
-
-
-
-<h2 class="wp-block-heading">Prédation</h2>
-
-
-
-<p>Les bousiers sont des proies recherchées par des vertébrés et des invertébrés, parfois en grandes quantités. La grande diversité de ces prédateurs de bousiers a sélectionné divers mécanismes anti-prédateurs&nbsp;: colorations cryptiques (camouflage) et aposématiques (imitations d’autres espèces) ; des sécrétions défensives ; des organes stridulants qui émettent des sons susceptibles d’effrayer l’agresseur&nbsp;; la capacité de vol et des changements dans le rythme d’activité journalier&nbsp;: ceci implique l’acquisition de l’endothermie (corps maintenu à t° constante) ; comportement de «&nbsp;faire le mort&nbsp;» (thanatose).</p>
-
-
-
-<p>Par ailleurs, la prédation exercée sur les larves pourrait avoir sélectionné certaines stratégies de nidification permettant l’évitement.</p>
-
-
-
-<p>Voir la chronique générale sur le Prédation qui s&rsquo;exerce sur les Bousiers</p>
-
-
-
-<h2 class="wp-block-heading">Parasitisme</h2>
-
-
-
-<p>Les bousiers sont attaqués par divers parasites externes (ectoparasites) ou internes (endoparasites). Les acariens ectoparasites réduisent la longévité, en particulier chez les grandes espèces de bousiers et peuvent interférer lors du choix du partenaire. Les mécanismes permettant de prévenir ou de limiter ces parasites externes incluent&nbsp;des traits :</p>
-
-
-
-<ul>
-<li>Comportementaux&nbsp;: se brosser ou chasser les parasites par des mouvements des pattes)</li>
-
-
-
-<li>Morphologiques&nbsp;: épaisseur de la cuticule (carapace) et pilosité</li>
-
-
-
-<li>Physiologiques et chimiques&nbsp;: sécrétions défensives.</li>
-</ul>
-
-
-
-<p>Ces substances chimiques émises par la cuticule servent aussi de signal de communication pour d’autres êtres vivants dont les Acariens transportés (phorésie)&nbsp;: elles facilitent la recherche de bousiers par ces acariens&nbsp;; on parle de kairomones.</p>
-
-
-
-<p>Les endoparasites peuvent nuire à la survie et au succès reproducteur des bousiers ; chez plusieurs espèces, l’infection par des nématodes parasites réduit la profondeur des galeries ainsi que le transport et la consommation de bouse. Les mécanismes de défense contre les endoparasites incluent&nbsp;:</p>
-
-
-
-<ul>
-<li>La toxicité des liquides digestifs,</li>
-
-
-
-<li>L’imperméabilité de la membrane qui tapisse l’intestin moyen,</li>
-
-
-
-<li>L’encapsulation des parasites ou des agents pathogènes au sein des tissus,</li>
-
-
-
-<li>Une réduction de la masse des réserves alimentaires destinées à la progéniture.</li>
-</ul>
-
-
-
-<p>&nbsp;La masse corporelle des bousiers et le diamètre maximal des particules ingérées peuvent varier en réponse à la pression exercée par l&rsquo;intensité de l&rsquo;infection par des vers parasites intestinaux (helminthes).</p>
-
-
-
-<p>Rendez-vous donc (voir introduction) dans une <a href="https://www.zoom-nature.fr/ecologie-fonctionnelle-des-bousiers-effets-sur-le-fonctionnement-des-ecosystemes/" title="">seconde chronique</a><strong><a href="https://www.zoom-nature.fr/ecologie-fonctionnelle-des-bousiers-effets-sur-le-fonctionnement-des-ecosystemes/" title=""> </a></strong>sur les effets des bousiers sur leur environnement&nbsp;: vous verrez qu’il y a beaucoup, beaucoup à découvrir sur ces insectes souvent méprisés et surtout méconnus&nbsp;!</p>
-
-
-
-<h2 class="wp-block-heading">Bibliographie</h2>
-
-
-
-<p><strong>A trait­based framework for dung beetle functional ecology</strong> Indradatta de Castro­Arrazola et al. J Anim Ecol. 2023;92:44–65.</p><p>The post <a href="https://www.zoom-nature.fr/traits-de-reponse-des-bousiers-a-lenvironnement/">Effets de l’environnement sur les traits des Bousiers</a> first appeared on <a href="https://www.zoom-nature.fr">Zoom Nature</a>.</p>]]></content:encoded>
-					
-		
-		
-			</item>
 	</channel>
 </rss>
 
@@ -1447,5 +1509,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 Mise en cache de page à l’aide de Disk: Enhanced (Page is feed) 
 Mibnifié utilisant Disk
 
-Served from: www.zoom-nature.fr @ 2026-12-06 22:42:31 by W3 Total Cache
+Served from: www.zoom-nature.fr @ 2026-12-19 14:57:45 by W3 Total Cache
 -->
