@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Wed, 16 Dec 2026 18:12:50 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 09:29:48 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Deux méga-dortoirs d’Hirondelles rustiques en France en fin d’été 2026</title>
+		<link>https://marcduquet.com/deux-mega-dortoirs-dhirondelles-rustiques-en-france-en-fin-dete-2026/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 09:29:48 +0000</pubDate>
+				<category><![CDATA[Ornithologie]]></category>
+		<category><![CDATA[Dortoir]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Hirundo rustica]]></category>
+		<category><![CDATA[Record]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9850</guid>
+
+					<description><![CDATA[Par Michel Barataud &#38; Marc Duquet I – Un dortoir dans la Creuse&#160;(MB) [NDLR : le texte relatif à ce dortoir est un résumé de l&#8217;article publié dans la revue Plume de Naturalistes par M. Barataud (2026)] Le petit village de Combeauvert dans la Creuse, avec ses quelques maisons aux étables vides, n’accueille plus que...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Nouvelles ornithos : 1-15 décembre 2026</title>
 		<link>https://marcduquet.com/nouvelles-ornithos-1-15-decembre-2026/</link>
 		
@@ -114,25 +132,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9115</guid>
 
 					<description><![CDATA[J’ai commencé à m’intéresser de près à la topographie de l’oiseau à la fin des années 1980, en lisant&#160;The New Approach to identification&#160;(Grant &#38; Mullarney 1989), un fascicule qui regroupait une série d’articles publiés dans la revue anglaise&#160;Birding World. Bien connaître la topographie permet de&#160;: 1) décrire un oiseau inconnu (p. ex. une espèce occasionnelle)...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Le Robin à flancs roux : statut en France et identification</title>
-		<link>https://marcduquet.com/le-robin-a-flancs-roux-statut-en-france-et-identification/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 11:06:34 +0000</pubDate>
-				<category><![CDATA[Ornithologie]]></category>
-		<category><![CDATA[France]]></category>
-		<category><![CDATA[Identification]]></category>
-		<category><![CDATA[Passereaux]]></category>
-		<category><![CDATA[Statut]]></category>
-		<category><![CDATA[Tarsiger cyanurus]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9613</guid>
-
-					<description><![CDATA[L&#8217;observation de trois Robins à flancs roux&#160;Tarsiger cyanurus en France cet automne m’a incité à faire le point sur le statut de cette espèce sibérienne dans notre pays, où son apparition semble de plus en plus régulière, sans doute en lien avec l’explosion de la population finlandaise, qui atteindrait 22000&#160;couples (Rajasärkkä&#160;2025, Duquet 2025). I –&#160;Le...]]></description>
 		
 		
 		
