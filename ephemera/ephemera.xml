@@ -12,13 +12,13 @@
 	<atom:link href="https://ephemera.insectes.org/publication/feed/" rel="self" type="application/rss+xml" />
 	<link>https://ephemera.insectes.org</link>
 	<description>Une revue scientifique dédiée aux insectes aquatiques.</description>
-	<lastBuildDate>Thu, 03 Dec 2026 09:56:13 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 12:37:31 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 <image>
 	<url>https://ephemera.insectes.org/wp-content/uploads/2023/11/ephemerae_full-150x150.png</url>
@@ -28,6 +28,33 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Chaetocladius barrandonus sp. n., a new crenobiontic species occurring in Southern France (Diptera, Chironomidae, Orthocladiinae)</title>
+		<link>https://ephemera.insectes.org/publication/chaetocladius-barrandonus-sp-n-a-new-crenobiontic-species-occurring-in-southern-france-diptera-chironomidae-orthocladiinae/</link>
+		
+		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 11:15:28 +0000</pubDate>
+				<category><![CDATA[Cevennes national park]]></category>
+		<category><![CDATA[conservation]]></category>
+		<category><![CDATA[new species]]></category>
+		<category><![CDATA[nouvelle espèce]]></category>
+		<category><![CDATA[Parc national des Cévennes]]></category>
+		<category><![CDATA[taxonomie]]></category>
+		<category><![CDATA[taxonomy]]></category>
+		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2496</guid>
+
+					<description><![CDATA[Male adult of Chaetocladius barrandonus sp. n.  is described based on material collected in the mountain stream of Barrandon at Saint-Etienne-du-Valdonnez (Lozère Dpt, S-France). Based on some unusual morphological characters (shape of anal point, inferior volsella, virga and gonostylus), the new species keys directly in the laminatus-group. Nevertheless, the new species is separated from other [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Male adult of <em>Chaetocladius barrandonus</em> sp. n.  is described based on material collected in the mountain stream of Barrandon at Saint-Etienne-du-Valdonnez (Lozère Dpt, S-France). Based on some unusual morphological characters (shape of anal point, inferior volsella, virga and gonostylus), the new species keys directly in the <em>laminatus</em>-group. Nevertheless, the new species is separated from other congeners by a combination of distinctive characters: palpomere 3 with 4 sensilla coeloconica; tergite IX semi-circular, postero-median area bearing 2 vertical ridges and numerous long setae, dorsal hump well developed; anal point triangular with pointed apex, densely covered with macrotrichia, distal part with 2 distinct setae; virga composed of 5 spines including 3 fused, located medially and 2 branched to diplodocus-like placed laterally; inferior volsella broadly triangular, with a right-angle apex; gonostylus distinctly triangular, crista dorsalis absent.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Chaetocladius preapicalis sp. n., a new crenophilic species occurring in Puy-de-Sancy area, continental France (Diptera, Chironomidae, Orthocladiinae)</title>
 		<link>https://ephemera.insectes.org/publication/chaetocladius-preapicalis-sp-n-a-new-crenophilic-species-occurring-in-puy-de-sancy-area-continental-france-diptera-chironomidae-orthocladiinae/</link>
 		
@@ -247,42 +274,6 @@
 					<description><![CDATA[Male adult of Heleniella reginae sp. n. is described based on material collected by Malaise traps placed along the glacial stream of Mutt (Swiss Alps, upper Rhône basin). Distinctive specific characters include in particular: anal tergal bands absent; virga composed of two long rods, thick basally fused apically; sternapodeme lacking lateral horn-like projection; anal point [&#8230;]]]></description>
 										<content:encoded><![CDATA[
 <p class="wp-block-paragraph">Male adult of <em>Heleniella reginae</em> sp. n. is described based on material collected by Malaise traps placed along the glacial stream of Mutt (Swiss Alps, upper Rhône basin). Distinctive specific characters include in particular: anal tergal bands absent; virga composed of two long rods, thick basally fused apically; sternapodeme lacking lateral horn-like projection; anal point short and wide, with apex composed of six small lobes; inferior volsella broadly semicircular and distinctly enlarged. The new species resembles to <em>H. assiana</em> Moubayed, 2026. They appear both to be considered as two sister species.</p>
-
-
-
-<p class="wp-block-paragraph"></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Communautés d&#8217;invertébrés des sources et des marais permanents et temporaires de haute montagne dans les bassins fermés de l’Orontes (Mont Liban)</title>
-		<link>https://ephemera.insectes.org/publication/communautes-dinvertebres-des-sources-et-des-marais-permanents-et-temporaires-de-haute-montagne-dans-les-bassins-fermes-de-lorontes-mont-liban/</link>
-		
-		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
-		<pubDate>Tue, 18 Aug 2026 09:51:59 +0000</pubDate>
-				<category><![CDATA[assèchement]]></category>
-		<category><![CDATA[bassins fermés de haute montagne]]></category>
-		<category><![CDATA[closed basins in high mountain]]></category>
-		<category><![CDATA[fauna invertebrate]]></category>
-		<category><![CDATA[habitats semi-rhéocrénal et lentique.]]></category>
-		<category><![CDATA[hydro period]]></category>
-		<category><![CDATA[invertébrés]]></category>
-		<category><![CDATA[karsts resurgences]]></category>
-		<category><![CDATA[milieux permanents ou temporaires]]></category>
-		<category><![CDATA[permanent or temporary wetlands]]></category>
-		<category><![CDATA[physico-chimie de l’eau]]></category>
-		<category><![CDATA[semi-rheocrenal and lentic habitats.]]></category>
-		<category><![CDATA[sources et marais]]></category>
-		<category><![CDATA[sources karstiques]]></category>
-		<category><![CDATA[springs and marshes]]></category>
-		<category><![CDATA[water physic-chemistry]]></category>
-		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2420</guid>
-
-					<description><![CDATA[Les paramètres physico-chimiques de l’eau et la faune benthique de deux bassins fermés (zones de sources et marais) du haut piémont Est du Mont Liban septentrional (B.V. Orontes, alt. 1 720 &#8211; 2 150m), ont été étudiés. Ces milieux sont oligotrophes avec des eaux naturellement alcalines (pH = 8 à 8,2). Les espèces de Chironomides [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Les paramètres physico-chimiques de l’eau et la faune benthique de deux bassins fermés (zones de sources et marais) du haut piémont Est du Mont Liban septentrional (B.V. Orontes, alt. 1 720 &#8211; 2 150m), ont été étudiés. Ces milieux sont oligotrophes avec des eaux naturellement alcalines (pH = 8 à 8,2). Les espèces de Chironomides et de Coléoptères Hydrocanthares et Hydrophilides sont les plus nombreuses parmi les invertébrés recensés dans les milieux étudiés. La composition de la faune benthique dépend principalement du type de sources, de la nature de substrat, de la trophie de l’eau et de la durée des périodes d’assèchement. Il apparait que l’activité humaine n’affecte que légèrement le peuplement benthique jusqu’à présent.</p>
 
 
 
