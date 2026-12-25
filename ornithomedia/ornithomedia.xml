@@ -12,7 +12,7 @@
 	<atom:link href="https://www.ornithomedia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.ornithomedia.com/</link>
 	<description>Le web de l&#039;ornithologie</description>
-	<lastBuildDate>Wed, 23 Dec 2026 07:28:31 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 25 Dec 2026 08:01:41 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -27,9 +27,30 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Le Houx commun, un arbuste emblématique de Noël et attractif pour de nombreux oiseaux</title>
+		<link>https://www.ornithomedia.com/pratique/conseils/le-houx-commun-un-arbuste-emblematique-de-noel-attractif-pour-de-nombreux-oiseaux/</link>
+					<comments>https://www.ornithomedia.com/pratique/conseils/le-houx-commun-un-arbuste-emblematique-de-noel-attractif-pour-de-nombreux-oiseaux/#respond</comments>
+		
+		<dc:creator><![CDATA[David]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 07:30:00 +0000</pubDate>
+				<category><![CDATA[Conseils]]></category>
+		<category><![CDATA[Pratique]]></category>
+		<guid isPermaLink="false">https://www.ornithomedia.com/?p=285425</guid>
+
+					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/pratique/conseils/le-houx-commun-un-arbuste-emblematique-de-noel-attractif-pour-de-nombreux-oiseaux/">Le Houx commun, un arbuste emblématique de Noël et attractif pour de nombreux oiseaux</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/pratique/conseils/le-houx-commun-un-arbuste-emblematique-de-noel-attractif-pour-de-nombreux-oiseaux/">Le Houx commun, un arbuste emblématique de Noël et attractif pour de nombreux oiseaux</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.ornithomedia.com/pratique/conseils/le-houx-commun-un-arbuste-emblematique-de-noel-attractif-pour-de-nombreux-oiseaux/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Pourquoi faut-il poursuivre le programme de renforcement de la population de Grands Tétras dans les Vosges, selon Patrick Zabé ?</title>
 		<link>https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/</link>
-					<comments>https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/#respond</comments>
+					<comments>https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/#comments</comments>
 		
 		<dc:creator><![CDATA[David]]></dc:creator>
 		<pubDate>Wed, 23 Dec 2026 07:28:30 +0000</pubDate>
@@ -39,11 +60,15 @@
 
 					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/">Pourquoi faut-il poursuivre le programme de renforcement de la population de Grands Tétras dans les Vosges, selon Patrick Zabé ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/">Pourquoi faut-il poursuivre le programme de renforcement de la population de Grands Tétras dans les Vosges, selon Patrick Zabé ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+										<content:encoded><![CDATA[
+
+
+
+<p>L’article <a href="https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/">Pourquoi faut-il poursuivre le programme de renforcement de la population de Grands Tétras dans les Vosges, selon Patrick Zabé ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.ornithomedia.com/magazine/analyses/pourquoi-faut-il-poursuivre-le-programme-de-renforcement-de-la-population-de-grands-tetras-dans-les-vosges-selon-patrick-zabe/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 			</item>
@@ -211,26 +236,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.ornithomedia.com/breves/le-declin-du-vautour-percnoptere-dans-les-pyrenees-occidentales-serait-il-lie-au-moins-en-partie-aux-interactions-avec-laigle-royal/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Irruption exceptionnelle de Geais des pinèdes et de Cassenoix d&#8217;Amérique en dehors de leur aire de répartition au cours de l&#8217;automne 2026</title>
-		<link>https://www.ornithomedia.com/breves/irruption-exceptionnelle-de-geais-des-pinedes-et-de-cassenoix-damerique-en-dehors-de-leur-aire-de-repartition-au-cours-de-lautomne-2026/</link>
-					<comments>https://www.ornithomedia.com/breves/irruption-exceptionnelle-de-geais-des-pinedes-et-de-cassenoix-damerique-en-dehors-de-leur-aire-de-repartition-au-cours-de-lautomne-2026/#respond</comments>
-		
-		<dc:creator><![CDATA[David]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 18:51:41 +0000</pubDate>
-				<category><![CDATA[Brèves]]></category>
-		<guid isPermaLink="false">https://www.ornithomedia.com/?p=284761</guid>
-
-					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/irruption-exceptionnelle-de-geais-des-pinedes-et-de-cassenoix-damerique-en-dehors-de-leur-aire-de-repartition-au-cours-de-lautomne-2026/">Irruption exceptionnelle de Geais des pinèdes et de Cassenoix d&rsquo;Amérique en dehors de leur aire de répartition au cours de l&rsquo;automne 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/breves/irruption-exceptionnelle-de-geais-des-pinedes-et-de-cassenoix-damerique-en-dehors-de-leur-aire-de-repartition-au-cours-de-lautomne-2026/">Irruption exceptionnelle de Geais des pinèdes et de Cassenoix d&rsquo;Amérique en dehors de leur aire de répartition au cours de l&rsquo;automne 2026</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.ornithomedia.com/breves/irruption-exceptionnelle-de-geais-des-pinedes-et-de-cassenoix-damerique-en-dehors-de-leur-aire-de-repartition-au-cours-de-lautomne-2026/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
