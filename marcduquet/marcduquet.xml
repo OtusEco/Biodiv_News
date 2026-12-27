@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Sun, 20 Dec 2026 09:29:48 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 19:09:34 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,34 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Florilège de bonnes nouvelles ornithologiques (II)</title>
+		<link>https://marcduquet.com/florilege-de-bonnes-nouvelles-ornithologiques-ii/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 19:09:33 +0000</pubDate>
+				<category><![CDATA[Ornithologie]]></category>
+		<category><![CDATA[Acrocephalus dumetorum]]></category>
+		<category><![CDATA[Apus affinis]]></category>
+		<category><![CDATA[Aquila heliaca]]></category>
+		<category><![CDATA[Cuculus canorus]]></category>
+		<category><![CDATA[Falco concolor]]></category>
+		<category><![CDATA[Falco rusticolus]]></category>
+		<category><![CDATA[Falco vespertinus]]></category>
+		<category><![CDATA[Geronticus eremita]]></category>
+		<category><![CDATA[Haliaeetus albicilla]]></category>
+		<category><![CDATA[Ichthyaetus audouinii]]></category>
+		<category><![CDATA[Muscicapa striata]]></category>
+		<category><![CDATA[Oenanthe isabellina]]></category>
+		<category><![CDATA[Otis tarda]]></category>
+		<category><![CDATA[Scolopax rusticola]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=9965</guid>
+
+					<description><![CDATA[Comme je l’ai déjà fait en 2025, voici quelques informations ornithologiques réjouissantes, résultant de publications scientifiques récentes, certaines déjà reprises par Ornithomedia et/ou BirdGuides. Il s’agit uniquement de nouvelles positives, notamment d’augmentation d’effectifs d’espèces menacées ou en déclin, ou de records divers, une petite note d’optimisme pour les fêtes de fin d’année&#160;! &#62;&#62; Les effets...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Deux méga-dortoirs d’Hirondelles rustiques en France en fin d’été 2026</title>
 		<link>https://marcduquet.com/deux-mega-dortoirs-dhirondelles-rustiques-en-france-en-fin-dete-2026/</link>
 		
@@ -113,25 +141,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9771</guid>
 
 					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le Râle des prés, mais aussi une Macreuse à front blanc au cap Gris-Nez, un Canard à front blanc dans les Côtes-d’Armor, une Sarcelle à ailes vertes dans le Finistère, un Vautour de Rüppel dans l’Ariège, un Aigle impérial en Camargue, l’Aigle criard estonien Karel qui traverse une nouvelle fois la France, un Busard d’Amérique dans le Morbihan,...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Topographie de l’oiseau (IV) : les parties nues</title>
-		<link>https://marcduquet.com/topographie-de-loiseau-iv-les-parties-nues/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 21:22:06 +0000</pubDate>
-				<category><![CDATA[Identification]]></category>
-		<category><![CDATA[Bec]]></category>
-		<category><![CDATA[Œil]]></category>
-		<category><![CDATA[Parties nues]]></category>
-		<category><![CDATA[Patte]]></category>
-		<category><![CDATA[Topographie]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9115</guid>
-
-					<description><![CDATA[J’ai commencé à m’intéresser de près à la topographie de l’oiseau à la fin des années 1980, en lisant&#160;The New Approach to identification&#160;(Grant &#38; Mullarney 1989), un fascicule qui regroupait une série d’articles publiés dans la revue anglaise&#160;Birding World. Bien connaître la topographie permet de&#160;: 1) décrire un oiseau inconnu (p. ex. une espèce occasionnelle)...]]></description>
 		
 		
 		
