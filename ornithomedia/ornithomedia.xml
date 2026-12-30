@@ -12,7 +12,7 @@
 	<atom:link href="https://www.ornithomedia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.ornithomedia.com/</link>
 	<description>Le web de l&#039;ornithologie</description>
-	<lastBuildDate>Sun, 27 Dec 2026 07:47:37 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 18:41:22 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -27,6 +27,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Comment différencier les Bruants masqué et des roseaux ?</title>
+		<link>https://www.ornithomedia.com/pratique/identification/comment-differencier-les-bruants-masque-et-des-roseaux/</link>
+					<comments>https://www.ornithomedia.com/pratique/identification/comment-differencier-les-bruants-masque-et-des-roseaux/#respond</comments>
+		
+		<dc:creator><![CDATA[David]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 18:11:01 +0000</pubDate>
+				<category><![CDATA[Identification]]></category>
+		<category><![CDATA[Pratique]]></category>
+		<guid isPermaLink="false">https://www.ornithomedia.com/?p=264402</guid>
+
+					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/pratique/identification/comment-differencier-les-bruants-masque-et-des-roseaux/">Comment différencier les Bruants masqué et des roseaux ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/pratique/identification/comment-differencier-les-bruants-masque-et-des-roseaux/">Comment différencier les Bruants masqué et des roseaux ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.ornithomedia.com/pratique/identification/comment-differencier-les-bruants-masque-et-des-roseaux/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>La population mondiale d&#8217;Ibis nippons a dépassé les 12 000 individus en 2025</title>
 		<link>https://www.ornithomedia.com/breves/la-population-mondiale-dibis-nippons-a-depasse-les-12-000-individus-en-2025/</link>
 					<comments>https://www.ornithomedia.com/breves/la-population-mondiale-dibis-nippons-a-depasse-les-12-000-individus-en-2025/#respond</comments>
@@ -215,27 +236,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.ornithomedia.com/breves/des-idees-de-livres-sur-les-oiseaux-recents-parus-en-2025-ou-en-2026-a-offrir-pour-noel/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>Où observer les oiseaux en hiver dans les herbus de la baie du Mont-Saint-Michel (Manche/Ille-et-Vilaine) ?</title>
-		<link>https://www.ornithomedia.com/magazine/observer-oiseaux-hiver-dans-herbus-baie-mont-saint-michel-manche-ille-vilaine-02833/</link>
-					<comments>https://www.ornithomedia.com/magazine/observer-oiseaux-hiver-dans-herbus-baie-mont-saint-michel-manche-ille-vilaine-02833/#respond</comments>
-		
-		<dc:creator><![CDATA[David]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 07:30:00 +0000</pubDate>
-				<category><![CDATA[Magazine]]></category>
-		<category><![CDATA[Observer en France]]></category>
-		<guid isPermaLink="false">http://www.ornitho2.on-web.fr/?p=86017</guid>
-
-					<description><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/observer-oiseaux-hiver-dans-herbus-baie-mont-saint-michel-manche-ille-vilaine-02833/">Où observer les oiseaux en hiver dans les herbus de la baie du Mont-Saint-Michel (Manche/Ille-et-Vilaine) ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<p>L’article <a href="https://www.ornithomedia.com/magazine/observer-oiseaux-hiver-dans-herbus-baie-mont-saint-michel-manche-ille-vilaine-02833/">Où observer les oiseaux en hiver dans les herbus de la baie du Mont-Saint-Michel (Manche/Ille-et-Vilaine) ?</a> est apparu en premier sur <a href="https://www.ornithomedia.com">Ornithomedia.com</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.ornithomedia.com/magazine/observer-oiseaux-hiver-dans-herbus-baie-mont-saint-michel-manche-ille-vilaine-02833/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
