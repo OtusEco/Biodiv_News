@@ -12,7 +12,7 @@
 	<atom:link href="https://ephemera.insectes.org/publication/feed/" rel="self" type="application/rss+xml" />
 	<link>https://ephemera.insectes.org</link>
 	<description>Une revue scientifique dédiée aux insectes aquatiques.</description>
-	<lastBuildDate>Mon, 21 Dec 2026 12:37:31 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 14:22:44 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Actualisation de l’inventaire régional des Tipuloidea et premières listes des familles des Trichoceridae et des Ptychopteridae pour les Hauts-de-France (Diptera)</title>
+		<link>https://ephemera.insectes.org/publication/actualisation-de-linventaire-regional-des-tipuloidea-et-premieres-listes-des-familles-des-trichoceridae-et-des-ptychopteridae-pour-les-hauts-de-france-diptera/</link>
+		
+		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 14:05:17 +0000</pubDate>
+				<category><![CDATA[Cylindrotomidae]]></category>
+		<category><![CDATA[inventaire national]]></category>
+		<category><![CDATA[Limoniidae]]></category>
+		<category><![CDATA[national inventory]]></category>
+		<category><![CDATA[Pediciidae]]></category>
+		<category><![CDATA[Tipulidae]]></category>
+		<category><![CDATA[Tipulomorpha]]></category>
+		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2500</guid>
+
+					<description><![CDATA[Des prospections récentes ont permis la découverte de 40 espèces de Tipuloidea nouvelles pour la région des Hauts-de-France : 32 Limoniidae, 1 Pediciidae et 7 Tipulidae. Deux cas particuliers sont signalés : le premier résulte d’une omission bibliographique et le second de la redécouverte d’une donnée historique conservée dans une collection muséale. Une première liste régionale [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Des prospections récentes ont permis la découverte de 40 espèces de Tipuloidea nouvelles pour la région des Hauts-de-France : 32 Limoniidae, 1 Pediciidae et 7 Tipulidae. Deux cas particuliers sont signalés : le premier résulte d’une omission bibliographique et le second de la redécouverte d’une donnée historique conservée dans une collection muséale. Une première liste régionale de 9 espèces de Trichoceridae est également présentée, et les espèces de Ptychopteridae recensées dans la région sont exposées. Parmi les espèces mentionnées, <em>Adelphomyia punctum</em> (Meigen, 1818) et <em>Tipula (Savtshenkia) holoptera</em> Edwards, 1939 sont signalées pour la première fois en France. Enfin, <em>Erioptera (Erioptera) divisa</em> (Walker, 1848), est retirée de la liste régionale des Hauts-de-France, sa mention n’étant pas considérée comme suffisamment étayée.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Chaetocladius barrandonus sp. n., a new crenobiontic species occurring in Southern France (Diptera, Chironomidae, Orthocladiinae)</title>
 		<link>https://ephemera.insectes.org/publication/chaetocladius-barrandonus-sp-n-a-new-crenobiontic-species-occurring-in-southern-france-diptera-chironomidae-orthocladiinae/</link>
 		
@@ -250,34 +273,6 @@
 					<description><![CDATA[Pedicia (Crunobia) pallens Savchenko, 1978, a species of Pediciidae previously known from Central Europe, the Balkan Peninsula and the Caucasus, is recorded from France for the first time, from the department of Val-d’Oise.]]></description>
 										<content:encoded><![CDATA[
 <p class="wp-block-paragraph"><em>Pedicia</em> (<em>Crunobia) pallens</em> Savchenko, 1978, a species of Pediciidae previously known from Central Europe, the Balkan Peninsula and the Caucasus, is recorded from France for the first time, from the department of Val-d’Oise.</p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Heleniella reginae sp. n., a new species occurring in the Mutt glacial stream, Swiss Alps (Diptera, Chironomidae, Orthocladiinae)</title>
-		<link>https://ephemera.insectes.org/publication/heleniella-reginae-sp-n-a-new-species-occurring-in-the-mutt-glacial-stream-swiss-alps-diptera-chironomidae-orthocladiinae/</link>
-		
-		<dc:creator><![CDATA[Michel Brulin]]></dc:creator>
-		<pubDate>Tue, 25 Aug 2026 08:52:02 +0000</pubDate>
-				<category><![CDATA[Alpes Suisses]]></category>
-		<category><![CDATA[conservation measures]]></category>
-		<category><![CDATA[mesures de conservation]]></category>
-		<category><![CDATA[new species]]></category>
-		<category><![CDATA[nouvelle espèce]]></category>
-		<category><![CDATA[Swiss Alps]]></category>
-		<category><![CDATA[taxonomie]]></category>
-		<category><![CDATA[taxonomy]]></category>
-		<guid isPermaLink="false">https://ephemera.insectes.org/?post_type=publication&#038;p=2428</guid>
-
-					<description><![CDATA[Male adult of Heleniella reginae sp. n. is described based on material collected by Malaise traps placed along the glacial stream of Mutt (Swiss Alps, upper Rhône basin). Distinctive specific characters include in particular: anal tergal bands absent; virga composed of two long rods, thick basally fused apically; sternapodeme lacking lateral horn-like projection; anal point [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">Male adult of <em>Heleniella reginae</em> sp. n. is described based on material collected by Malaise traps placed along the glacial stream of Mutt (Swiss Alps, upper Rhône basin). Distinctive specific characters include in particular: anal tergal bands absent; virga composed of two long rods, thick basally fused apically; sternapodeme lacking lateral horn-like projection; anal point short and wide, with apex composed of six small lobes; inferior volsella broadly semicircular and distinctly enlarged. The new species resembles to <em>H. assiana</em> Moubayed, 2026. They appear both to be considered as two sister species.</p>
-
-
-
-<p class="wp-block-paragraph"></p>
 ]]></content:encoded>
 					
 		
