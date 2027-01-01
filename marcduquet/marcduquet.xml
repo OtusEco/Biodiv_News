@@ -12,7 +12,7 @@
 	<atom:link href="https://marcduquet.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://marcduquet.com</link>
 	<description>Une eRevue pour les ornithos de terrain</description>
-	<lastBuildDate>Sun, 27 Dec 2026 19:09:34 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 14:10:26 +0000</lastBuildDate>
 	<language>fr-FR</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,23 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Nouvelles ornithos : 16-31 décembre 2026</title>
+		<link>https://marcduquet.com/nouvelles-ornithos-16-31-decembre-2026/</link>
+		
+		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 13:18:30 +0000</pubDate>
+				<category><![CDATA[Observations]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Paléarctique occidental]]></category>
+		<category><![CDATA[Raretés]]></category>
+		<guid isPermaLink="false">https://marcduquet.com/?p=10019</guid>
+
+					<description><![CDATA[Parmi les nouveautés de cette quinzaine, il faut souligner le retour du Plongeon du Pacifique dans les Côtes-d’Armor, la présence de quatre Traquets du désert entre la Bretagne et la Camargue, d’un Bruant masqué dans le Nord et d’un Bruant à calotte blanche en Camargue, l’observation d’une Oie de la toundra sur le Rhône et...]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Florilège de bonnes nouvelles ornithologiques (II)</title>
 		<link>https://marcduquet.com/florilege-de-bonnes-nouvelles-ornithologiques-ii/</link>
 		
@@ -124,23 +141,6 @@
 		<guid isPermaLink="false">https://marcduquet.com/?p=9755</guid>
 
 					<description><![CDATA[Par Bernard Recorbet, Pierre Zimberlin, Lisa Brenot, Philippe Ansel, Yves Lecureux et Julien Baudat-Franceschi Depuis mai 2018, date à laquelle les premiers chants ont été notés au dessus de la station de Capanelle à Ghisoni (Corse), une quinzaine de données d’Accenteur mouchet&#160;Prunella&#160;modularis, essentiellement des oiseaux chanteurs, ont été obtenues en période de reproduction sur l’île...]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Nouvelles ornithos : 16-30 novembre 2026</title>
-		<link>https://marcduquet.com/nouvelles-ornithos-16-30-novembre-2026/</link>
-		
-		<dc:creator><![CDATA[Marc Duquet]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 13:11:32 +0000</pubDate>
-				<category><![CDATA[Observations]]></category>
-		<category><![CDATA[France]]></category>
-		<category><![CDATA[Paléarctique occidental]]></category>
-		<category><![CDATA[Raretés]]></category>
-		<guid isPermaLink="false">https://marcduquet.com/?p=9771</guid>
-
-					<description><![CDATA[Parmi les nouveautés de la quinzaine figurent une nouvelle espèce pour la France, le Râle des prés, mais aussi une Macreuse à front blanc au cap Gris-Nez, un Canard à front blanc dans les Côtes-d’Armor, une Sarcelle à ailes vertes dans le Finistère, un Vautour de Rüppel dans l’Ariège, un Aigle impérial en Camargue, l’Aigle criard estonien Karel qui traverse une nouvelle fois la France, un Busard d’Amérique dans le Morbihan,...]]></description>
 		
 		
 		
